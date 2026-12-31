@@ -1,0 +1,206 @@
+{
+  "grid": [
+    "######P##",
+    "####G#R##",
+    "###BUREAU",
+    "####A#S##",
+    "#MADRAS#L",
+    "#U##D###A",
+    "#S#SIMSEK",
+    "#I##A###H",
+    "#C#INDIA#"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-30",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5D"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "current_affairs_fan",
+      "words_solved": 0
+    }
+  ],
+  "puzzle_id": "loop-4",
+  "words": [
+    {
+      "answer": "PRESS",
+      "clue": "BIRAC's ₹1,000 Crore release",
+      "col": 7,
+      "direction": "down",
+      "id": "1D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "GUARDIAN",
+      "clue": "Newspaper covering MCG heat",
+      "col": 5,
+      "direction": "down",
+      "id": "2D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Play allowed to continue despite temperatures soaring above 40C at MCG",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGRrYnhCSHZHc0IwOEYwWUUwanBTZUFtdXBRbWQ3cDlPWDgtS1NmaHVCeWFuSHVxVjl1TkFIV3RKWkEzeXVYSHlRa09Ub0E5YkdHM3Z2RElUSUJnelFqQV93ZC0yRGJxLXkzOFRIaWdJR0tGa1VVY2xuU0NHa2hEd3RyMVBBcjlMWFAtZXpjTTV2cDNCajZwalZkLVI2cUczYnNOaXV4QnNDVUtocG11WTEwRFBjQmc?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "BUREAU",
+      "clue": "Jitendra Singh Press Information ____",
+      "col": 4,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "MADRAS",
+      "clue": "IIT's diamond tech hub",
+      "col": 2,
+      "direction": "across",
+      "id": "4A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "IIT Madras advances indigenous diamond technology for quantum sensing and Diamontronics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSExtUm9Cak1iWjN0eUlqNWZDdm5Kc1pqcVFlSFlCVndaMnRmRkhJLW1BVktTWUV3VWcwZ2tRajd5V0wxcHUzb3NzMzA2ejZhZWdRTTh2MzNtNVp1Q0JXSFhEdHFaODBwZTdScmZXS3Y5SlVkajJlRjM4bTlIeUYtZ2hUR1NPYXZCSFcwNFBtS1NxSjlwU0pPdGlYNXVkdlhTUjJBems4TjEycTk2bWhEb0d3V2tVUkZlaTNIYw?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "Spotify partner in Maybelline's Indian stage event",
+      "col": 2,
+      "direction": "down",
+      "id": "4D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FjMTZ4MHd4Wk5ia2NNWWVxeE1BdEZCODZmdFZNU1RWNlF5WXdjcE5xY1VUcUxDY0VDYUVRNEdzamFadUJtWWpjbmhFb29RNnFUeVlsTXg5LUJERzhIbVFqeDIwbzMzNkhqLUpZUWJRUllvVEZ3RVQwV2lPdFN5VGttbkxhSWNTNDFnVGl4TGVxV2lYT0VkLWVXTVVqOFlTQ2JTRU82X2ZBbVZnejZzVDR0cE92WmJ6RlExUFNLTVM0VEh1Z3c?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "LAKH",
+      "clue": "…Through BIRAC, as a part of ₹1 ____ Crore RDI Fund to Boost Industry Participation in…",
+      "col": 9,
+      "direction": "down",
+      "id": "5D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "SIMSEK",
+      "clue": "Tommy ____ appointed Head Physiotherapist of Indian Men’s Cricket Team",
+      "col": 4,
+      "direction": "across",
+      "id": "6A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Tommy Simsek appointed Head Physiotherapist of Indian Men’s Cricket Team",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2RhRGhwZVFzX0VyRDg0MDRSNDFpR01YSWpsZmlDRWdXU3NUNUJUVFFSTUoxUkFsOVFIUWpzLVdqRC1leUhPWERNM0t5WnVlNzNZeVBmODk2WVNQVDRlRmlIMm1TaHNuNTA0SmkxMDF0UVNhWmR3M2M0NUN2TEZZd3UweXBRZ19zZG9tSjFlUWZQMWpIRGIzVFBQek9wNFRrcGVWMFV0WQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "Maybelline‑Spotify collab location",
+      "col": 4,
+      "direction": "across",
+      "id": "7A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FjMTZ4MHd4Wk5ia2NNWWVxeE1BdEZCODZmdFZNU1RWNlF5WXdjcE5xY1VUcUxDY0VDYUVRNEdzamFadUJtWWpjbmhFb29RNnFUeVlsTXg5LUJERzhIbVFqeDIwbzMzNkhqLUpZUWJRUllvVEZ3RVQwV2lPdFN5VGttbkxhSWNTNDFnVGl4TGVxV2lYT0VkLWVXTVVqOFlTQ2JTRU82X2ZBbVZnejZzVDR0cE92WmJ6RlExUFNLTVM0VEh1Z3c?oc=5"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

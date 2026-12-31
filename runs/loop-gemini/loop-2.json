@@ -1,0 +1,218 @@
+{
+  "grid": [
+    "#########",
+    "###TIMES#",
+    "#T#O#A###",
+    "#I#U#G###",
+    "#BUREAU##",
+    "#E###Z###",
+    "#T##HINDU",
+    "TATA#N###",
+    "#N##NEXT#"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-28",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "TIMES",
+          "word": "1A"
+        },
+        {
+          "guess": "TATA",
+          "word": "6A"
+        },
+        {
+          "guess": "TOUR",
+          "word": "1D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 3
+    },
+    {
+      "attempts": [
+        {
+          "guess": "TIBETAN",
+          "word": "3D"
+        },
+        {
+          "guess": "HINDU",
+          "word": "5A"
+        },
+        {
+          "guess": "UNION",
+          "word": "1A"
+        },
+        {
+          "guess": "TATA",
+          "word": "6A"
+        },
+        {
+          "guess": "NEXT",
+          "word": "7A"
+        },
+        {
+          "guess": "TIMES",
+          "word": "1A"
+        },
+        {
+          "guess": "BHAVAN",
+          "word": "4A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "TATA",
+          "word": "6A"
+        },
+        {
+          "guess": "TIMES",
+          "word": "1A"
+        },
+        {
+          "guess": "HINDU",
+          "word": "5A"
+        },
+        {
+          "guess": "BUREAU",
+          "word": "4A"
+        },
+        {
+          "guess": "TOUR",
+          "word": "1D"
+        },
+        {
+          "guess": "SITE",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 5
+    }
+  ],
+  "puzzle_id": "loop-2",
+  "words": [
+    {
+      "answer": "TIMES",
+      "clue": "Union publication featuring this year's football All-Stars.",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Meet this year’s Times Union football All-Stars",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mRU9CQlRRMGQxbWpQUmFINjEwVmZEVG9FX3daODBwdDdjeGowQllwUzJjNjNvNDM0YjNCeDdiZWpDQXNuWEJFUXVYcFRKdHlkOU1OUERhOTdXOGNQeVRVV3ZMSjI?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TOUR",
+      "clue": "Circuit featuring 10 storylines to watch in 2027.",
+      "col": 4,
+      "direction": "down",
+      "id": "1D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "10 storylines to watch in 2027: Part 1",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5abDdvaE5LRklLRmNiT2tJQnVueXloOWhWSEExdnBGS1FIX0kwb2VqajVQR3o4T3BybGFoRzQwMldCNVpOS2hCTnJCTS1GZWhuOGMtRVhBRWttRW1jSzV4Q042Wi04UXBBaGpkajBKMGs4cHlwaTNaVg?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "MAGAZINE",
+      "clue": "Source for the 10 Best Non-Fiction Books of 2026.",
+      "col": 6,
+      "direction": "down",
+      "id": "2D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "10 Best Non-Fiction Books of 2026: India’s Politics, Society, Economy and Changing World",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnFGMDlycHNmTXVsOTYzLWhjQ196Ynd3Rjlkek1jTlc1LUY2Wm9TNVUyUFBjR3oxQ1ZYd0FwR2ZyaHBGMl8wTzBwQWN0aUhzWlg5VmszMGxyWmtRQjVGZWEydE9NRG9QdlNKLU1KbkpKUklzTTRGWGlFc0R4UlpOa3FYcFVqYVpvWkoyR0pKUVhUWjZS0gGbAUFVX3lxTE5DckJUUU5IdU9NLTl6dS1CUWkwSUhGeXFGMWJnQmZFaHV3VUdxbkxZWG5NbENwUXRjWi1OS196QU00d0s4YUpGdFJsandCZkVtNzR1bEtUaFRfWTNsWHNBYVBZc0pYM3lhang4WlZyRTVSSXVydUVFUkJsMHZrMmZQakIxV3JyMlBtcUY5dWhWWTFicE9TNi11eFU4?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "TIBETAN",
+      "clue": "Review source reporting on a China-sanitised Bollywood film.",
+      "col": 2,
+      "direction": "down",
+      "id": "3D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "China-sanitised Bollywood film seen as a flop",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ29DUER1SXJkUHVZYXBwWkF3dElEZVA4THdhdjRUS19JSENQdU45S0dYQzdPMVRyVURLYVJ4UVpEWXI0R2VqQWRDYW5EQXRpZGdzeFg5b0drNE8waTJrQmQxenAtc1pxSlRaYnp5d2NhNWdqMjdCdmh4Z2NDRlY3VUF3?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "BUREAU",
+      "clue": "Dr. Jitendra Singh spoke at this year-end press entity.",
+      "col": 2,
+      "direction": "across",
+      "id": "4A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Technology turning into a Force Multiplier for Governance, Industry and Economic Growth; India’s scientific capabilities Driving Progress Across Sectors: Dr. Jitendra Singh at Year-End Press Briefing on Achievements of Science Ministries",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhUnpVWDJ1aW5tbXp5SnVnNXk3LXJqTUY5UF9uVWJoS25adGduU25mdHdIWm1EN2cxTDA2czE2T1pMT01lWGF6bXl1RGpFeUxyeFhjUjRnTDRORHRTNWpNOFprSUtxcTVJekYydUpmMVREZElwbUdaYm5n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "Newspaper reporting the death of producer Siyad Koker.",
+      "col": 5,
+      "direction": "across",
+      "id": "5A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Veteran Malayalam film producer Siyad Koker dies",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2VNTG95eXJUMEdtcHFTUVJSSWFFZ3gwaFRsSmEzQmpyZzdXZzE4YTBOZWFhMHNYMnRLZ3ZTX18tbllaMkVQRWU3VHEwbl9QUUhhcEZQcE9EeVJYRUE4djl2WmNKUzVHRzlKb3N6T3hpQl9XdkNsMHhBQmlXbFNxdU9uR3lEOUt1dWpQR2Z6dlpZNXdaNFk1cC01X0J0OWtZbG1ObklJVS0weXo5QmZma1BzMjnSAbsBQVVfeXFMTlI5M2JpcHQ1WUhpc2w0RGwyaFJ0UzBMMWtoczJiZFB4N3R1cE1fejJ0WkloUmdvNVF3Y05tcnhWYWlCaWlOR1FxUmdyd1l2QzNobmo5Qk5IZHdQWmNLRXd6TkpEZk5Ka3R1WWZZTGlGQ3NiTzUwbC1vYkxJcmRqaTJKRmNYZzVuWkNqRlFjZ2daX3FPWS1sNEp4TEQ2RllHNi03MHlQQVBQd0tjdFhXNlFZa1hLcGlwSnNwZw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "TATA",
+      "clue": "Nano creator whose brand defined his legacy.",
+      "col": 1,
+      "direction": "across",
+      "id": "6A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Ratan Tata’s Brand India: From Tanishq to Tata Nano, the Businesses That Defined His Legacy",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFBDS3kzVFFWSDdTMmt1b0hKYzNqQ1NqRWxzV1pCMm9BUXJNdVpaREFhSXpDUFVmOTg2b2JXRk5HUVMyLUo4bl9zMWhETHFoc2lUWXRVa2x5Um5KcWlRa2F6M2ppMjdvTkdrREY3V2E3Ui1wY3E3T1R4QW5MOTVwcS1iN0U4MGZHeUlPZ1FxWGt0UUtXcUxockJKbGhWakJtZ1RwV2MtZFMwYS1ycURqemt1b2h1SEh4U0JjQUpRWlpUenc?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "NEXT",
+      "clue": "Best Picture site covering the 2026 GAFCA winners.",
+      "col": 5,
+      "direction": "across",
+      "id": "7A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "The 2026 Georgia Film Critics Association (GAFCA) Winners",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW4xV01YakRacGk4bFk2SmFDVDBUeWIxbEhYemJzZEtXY3EzYUZmUlhPSC1NbkNiZDVfZDg3bzVVOHpFbURkWV9XcVR4NWdpR2VIelN5V2JLeWJPd1ktU3NpLTNOWnVGODNpU3NIenNjZTNON3EtQXZxSm8zR0dKYW1zWG5WaFJ4OGRfbQ?oc=5"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

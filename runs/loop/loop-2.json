@@ -1,0 +1,242 @@
+{
+  "grid": [
+    "####M####",
+    "##G#U#B##",
+    "##U#SOUTH",
+    "##A#I#R##",
+    "#CRICKET#",
+    "##D###A##",
+    "WAI#TOUR#",
+    "##A######",
+    "HINDU####"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-28",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "CRICKET",
+          "word": "5A"
+        },
+        {
+          "guess": "TOUR",
+          "word": "7A"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 3
+    },
+    {
+      "attempts": [
+        {
+          "guess": "MUSIC",
+          "word": "1D"
+        },
+        {
+          "guess": "GUARDIAN",
+          "word": "2D"
+        },
+        {
+          "guess": "HINDU",
+          "word": "8A"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "WAI",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 4
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "SOUTH",
+          "word": "4A"
+        },
+        {
+          "guess": "WAI",
+          "word": "6A"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 3
+    }
+  ],
+  "puzzle_id": "loop-2",
+  "words": [
+    {
+      "answer": "MUSIC",
+      "clue": "Chinese ____ Student Plays Classical ____ For Chickens, Claims They Lay More Eggs",
+      "col": 5,
+      "direction": "down",
+      "id": "1D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Chinese Music Student Plays Classical Music For Chickens, Claims They Lay More Eggs",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenI1aXdidTNEbG1obGdETUZxbzJVQ3JVWVE3amRNQUg3YTNNZjR0SURaOEhnLTAyaHd6TElSUFZlU2k4VUpPczZKN19qX1ZaMmw5aThGWFBfazYwU2FNTlo2U1BVODViN1ZIVWRIejZKRHZTRXhxZ1ZnZkcwWUdwMHBtU2kyaUxiTF9kYlBVdEJoQzRLV3VCRlhKbjIzOGtyQnZLNjlwallOcEZSUG9PVkF2SUlaRG5FTXRLRNIBxAFBVV95cUxNT0JTWDAxV0RqXzZtdHVBaWZqNDZXSzA1VElTbHZxdHBaNHRlTV8xVFZuc1lETVdYYWk3eXZoSVR0dnZEZ3BUNExmOF9TNDIyT2RFTWtucmpIVWliVmJNMEdVRG5vM0RaM3ZsaTFpeGhJS0E2Z0lzTFFXR2M3NkNiUEF2VU1wbDd6emx3b2NfczllRlo1S0ZVWld4TXM4Ykg3cmlmUjRtSV9Oajd5MU1JMW8xcHRKcnd4cHIxQl8tUWMtSjNi?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "GUARDIAN",
+      "clue": "…Service is my feelgood movie The ____",
+      "col": 3,
+      "direction": "down",
+      "id": "2D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem9kSlBRaUt2RXZ6NmwzeUkwbHEybHloVmhKVXZVTUMta2JVQ1h0UlplWkhXSFlyb1RUVTd2ZWU2VGktM3FtX05xZkhaZEZKN3AxbzliMWd0cGRtX1NtM1J0OVF5ZW1MZzZTM1psd2ZqOE5abTVQMWJBR3RZT0xXZ2lQaFI4TS1JUjE2dXo4SEI1cDZmYlNFRXd1ODFMUQ?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "BUREAU",
+      "clue": "…Ministries Press Information ____",
+      "col": 7,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Technology turning into a Force Multiplier for Governance, Industry and Economic Growth; India’s scientific capabilities Driving Progress Across Sectors: Dr. Jitendra Singh at Year-End Press Briefing on Achievements of Science Ministries",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhUnpVWDJ1aW5tbXp5SnVnNXk3LXJqTUY5UF9uVWJoS25adGduU25mdHdIWm1EN2cxTDA2czE2T1pMT01lWGF6bXl1RGpFeUxyeFhjUjRnTDRORHRTNWpNOFprSUtxcTVJekYydUpmMVREZElwbUdaYm5n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "SOUTH",
+      "clue": "The catch in India’s submarine ambition ____ China Morning Post",
+      "col": 5,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Built locally, powered abroad? The catch in India’s submarine ambition",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZm9IWFAxY2JRLXZrSkNTempPaTJxWnlNbmFzVzhlbVRTWThWeXBnR21VT2F6WXhjZjluc3NiS1QwYU11ZnRUeHRsY0hjbWFXWmRtYy1HWGFnQjQxLXd2UFJ2cjhWRHpxXzZRbzhwM055ajJidEt3SUMxRHFBdFhfRFRVSjd3VW9zWThqUWExLWEzX2g3YzdZUmh5bWFlQWxSUUpZWGYwWXpzaFowd3d6QlZiLTRCcUXSAbcBQVVfeXFMUHlsa0JGZ1BlZWhya09GNTA5SzNCcjBNVm5LdGg4bzdBdGRHcThFcWU5MENuSTBtUVVEcG5TaWRGOTVQN1IyNENMbGw4Rm91SVRmalduQ256alVUUGlsemp4LW9HdWlxemVhWGtqY3RPY05SY1laaUduRzZKbkVxZlF1LUFwM2FsNUN6d1BwSm5ONWhDWnBIZUJWUGpoN0R2Yk5YWElfYWxLY3JVTXB4WmVmSlY1WURN?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "CRICKET",
+      "clue": "Jack Leach added to England Test squad England and Wales ____ Board (ECB)",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Jack Leach added to England Test squad",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdFpmM3pWN295S1NJY2RyUFZ5TWhjYnlqTl9adEY5cEE3Yy1hLTRFQU9oNGk1YWtkTGNNMFpzR1FvVGZTTEs1djQ1THdXR08wWlhhQjQyT1VIWnZzQU5jbERkTjNnRlJiVl9xaS01dk1pb0lTZlpIb2lOU29YQQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "WAI",
+      "clue": "____ ____’s Big India Bet: Can Quick Commerce Help Build a Bigger Noodle Business?",
+      "col": 1,
+      "direction": "across",
+      "id": "6A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Wai Wai’s Big India Bet: Can Quick Commerce Help Build a Bigger Noodle Business?",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemJMenA1THFVYnRhUW9PN3lhcVZsLXpfa1RrTHoxTUZZa3dwVHcyNzVoUlBxX2JLYzBSMnhuOU9rM29PUXg0bmd6a3M0SkE1NjZNTm5RWFhfa3JPNDNMcFBYWEkwZGtlZkJlc2kyM1NUdnVNcHFZT2Y4YVNZZW42dWhkV2Z6UzVqLWpuaGdxaXZVVHNtRnlwZnBIUTJZc19aRmdXRUVFQVRVWlRQWlpfYlNSR1Y?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "TOUR",
+      "clue": "10 storylines to watch in 2027: Part 1 ATP ____",
+      "col": 5,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "10 storylines to watch in 2027: Part 1",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5abDdvaE5LRklLRmNiT2tJQnVueXloOWhWSEExdnBGS1FIX0kwb2VqajVQR3o4T3BybGFoRzQwMldCNVpOS2hCTnJCTS1GZWhuOGMtRVhBRWttRW1jSzV4Q042Wi04UXBBaGpkajBKMGs4cHlwaTNaVg?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "Veteran Malayalam film producer Siyad Koker dies The ____",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Veteran Malayalam film producer Siyad Koker dies",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2VNTG95eXJUMEdtcHFTUVJSSWFFZ3gwaFRsSmEzQmpyZzdXZzE4YTBOZWFhMHNYMnRLZ3ZTX18tbllaMkVQRWU3VHEwbl9QUUhhcEZQcE9EeVJYRUE4djl2WmNKUzVHRzlKb3N6T3hpQl9XdkNsMHhBQmlXbFNxdU9uR3lEOUt1dWpQR2Z6dlpZNXdaNFk1cC01X0J0OWtZbG1ObklJVS0weXo5QmZma1BzMjnSAbsBQVVfeXFMTlI5M2JpcHQ1WUhpc2w0RGwyaFJ0UzBMMWtoczJiZFB4N3R1cE1fejJ0WkloUmdvNVF3Y05tcnhWYWlCaWlOR1FxUmdyd1l2QzNobmo5Qk5IZHdQWmNLRXd6TkpEZk5Ka3R1WWZZTGlGQ3NiTzUwbC1vYkxJcmRqaTJKRmNYZzVuWkNqRlFjZ2daX3FPWS1sNEp4TEQ2RllHNi03MHlQQVBQd0tjdFhXNlFZa1hLcGlwSnNwZw?oc=5"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

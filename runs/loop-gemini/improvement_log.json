@@ -1,0 +1,290 @@
+{
+  "best_in_target": 2,
+  "best_params": {
+    "clue_directness": 0.7,
+    "crossing": true,
+    "headline_share": 0.55,
+    "min_clue_overlap": 2,
+    "quickwins": true,
+    "topic_mix": {
+      "current_affairs": 3,
+      "entertainment": 3,
+      "sports": 2
+    }
+  },
+  "best_round": 4,
+  "last_params": {
+    "clue_directness": 0.65,
+    "crossing": true,
+    "headline_share": 0.45,
+    "min_clue_overlap": 2,
+    "quickwins": true,
+    "topic_mix": {
+      "current_affairs": 3,
+      "entertainment": 3,
+      "sports": 2
+    }
+  },
+  "rounds": [
+    {
+      "body_answers": 4,
+      "candidates": {
+        "current_affairs": 24,
+        "entertainment": 24,
+        "sports": 24
+      },
+      "changes": [
+        "Average solves 3.3/8 (target 5-6, easier overall; low sports_fan 2, high entertainment_fan 4): headline_share 0.35 -> 0.45 and clue directness 0.6 -> 0.65."
+      ],
+      "checker": "PASS",
+      "headline_answers": 4,
+      "in_target": 0,
+      "news_date": "2026-12-27",
+      "news_source": "rss",
+      "params_after": {
+        "clue_directness": 0.65,
+        "crossing": true,
+        "headline_share": 0.45,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 2,
+          "sports": 3
+        }
+      },
+      "params_before": {
+        "clue_directness": 0.6,
+        "crossing": true,
+        "headline_share": 0.35,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 2,
+          "sports": 3
+        }
+      },
+      "placement_fallback": false,
+      "round": 1,
+      "solves": {
+        "current_affairs_fan": 4,
+        "entertainment_fan": 4,
+        "sports_fan": 2
+      },
+      "topics": {
+        "current_affairs": 3,
+        "entertainment": 2,
+        "sports": 3
+      }
+    },
+    {
+      "body_answers": 6,
+      "candidates": {
+        "current_affairs": 24,
+        "entertainment": 24,
+        "sports": 24
+      },
+      "changes": [
+        "Average solves 4.3/8 (target 5-6, easier overall; low sports_fan 3, high entertainment_fan 5): headline_share 0.45 -> 0.55 and clue directness 0.65 -> 0.7."
+      ],
+      "checker": "PASS",
+      "headline_answers": 2,
+      "in_target": 2,
+      "news_date": "2026-12-28",
+      "news_source": "rss",
+      "params_after": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 2,
+          "sports": 3
+        }
+      },
+      "params_before": {
+        "clue_directness": 0.65,
+        "crossing": true,
+        "headline_share": 0.45,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 2,
+          "sports": 3
+        }
+      },
+      "placement_fallback": false,
+      "round": 2,
+      "solves": {
+        "current_affairs_fan": 5,
+        "entertainment_fan": 5,
+        "sports_fan": 3
+      },
+      "topics": {
+        "current_affairs": 3,
+        "entertainment": 3,
+        "sports": 2
+      }
+    },
+    {
+      "body_answers": 4,
+      "candidates": {
+        "current_affairs": 24,
+        "entertainment": 24,
+        "sports": 24
+      },
+      "changes": [
+        "Spread too wide (entertainment_fan 4 vs sports_fan 8): moved one word slot from sports to entertainment (mix now {'sports': 2, 'entertainment': 3, 'current_affairs': 3})."
+      ],
+      "checker": "PASS",
+      "headline_answers": 4,
+      "in_target": 1,
+      "news_date": "2026-12-29",
+      "news_source": "rss",
+      "params_after": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 3,
+          "sports": 2
+        }
+      },
+      "params_before": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 2,
+          "sports": 3
+        }
+      },
+      "placement_fallback": false,
+      "round": 3,
+      "solves": {
+        "current_affairs_fan": 6,
+        "entertainment_fan": 4,
+        "sports_fan": 8
+      },
+      "topics": {
+        "current_affairs": 4,
+        "entertainment": 1,
+        "sports": 3
+      }
+    },
+    {
+      "body_answers": 4,
+      "candidates": {
+        "current_affairs": 22,
+        "entertainment": 16,
+        "sports": 19
+      },
+      "changes": [
+        "All personas solved 5-7 (target 5-6), average 5.7: no parameter change; the current settings are already in range."
+      ],
+      "checker": "PASS",
+      "headline_answers": 4,
+      "in_target": 2,
+      "news_date": "2026-12-30",
+      "news_source": "rss",
+      "params_after": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 3,
+          "sports": 2
+        }
+      },
+      "params_before": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 3,
+          "sports": 2
+        }
+      },
+      "placement_fallback": false,
+      "round": 4,
+      "solves": {
+        "current_affairs_fan": 5,
+        "entertainment_fan": 7,
+        "sports_fan": 5
+      },
+      "topics": {
+        "current_affairs": 2,
+        "entertainment": 3,
+        "sports": 3
+      }
+    },
+    {
+      "body_answers": 3,
+      "candidates": {
+        "current_affairs": 24,
+        "entertainment": 24,
+        "sports": 24
+      },
+      "changes": [
+        "Average solves 6.7/8 (target 5-6, harder overall; low sports_fan 6, high entertainment_fan 7): headline_share 0.55 -> 0.45 and clue directness 0.7 -> 0.65."
+      ],
+      "checker": "PASS",
+      "headline_answers": 5,
+      "in_target": 1,
+      "news_date": "2026-12-31",
+      "news_source": "rss",
+      "params_after": {
+        "clue_directness": 0.65,
+        "crossing": true,
+        "headline_share": 0.45,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 3,
+          "sports": 2
+        }
+      },
+      "params_before": {
+        "clue_directness": 0.7,
+        "crossing": true,
+        "headline_share": 0.55,
+        "min_clue_overlap": 2,
+        "quickwins": true,
+        "topic_mix": {
+          "current_affairs": 3,
+          "entertainment": 3,
+          "sports": 2
+        }
+      },
+      "placement_fallback": false,
+      "round": 5,
+      "solves": {
+        "current_affairs_fan": 7,
+        "entertainment_fan": 7,
+        "sports_fan": 6
+      },
+      "topics": {
+        "current_affairs": 3,
+        "entertainment": 3,
+        "sports": 2
+      }
+    }
+  ]
+}

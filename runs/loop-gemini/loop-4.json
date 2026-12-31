@@ -1,0 +1,246 @@
+{
+  "grid": [
+    "##EXPRESS",
+    "####R####",
+    "###HERALD",
+    "####S###E",
+    "##MUSIC#C",
+    "######R#C",
+    "BARCELONA",
+    "######R#N",
+    "##SIMSEK#"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-30",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "BARCELONA",
+          "word": "7A"
+        },
+        {
+          "guess": "SIMSEK",
+          "word": "8A"
+        },
+        {
+          "guess": "BIRAC",
+          "word": "2D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        },
+        {
+          "guess": "EXPRESS",
+          "word": "1A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "DECCAN",
+          "word": "3A"
+        },
+        {
+          "guess": "DECCAN",
+          "word": "4D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        },
+        {
+          "guess": "BARCELONA",
+          "word": "7A"
+        },
+        {
+          "guess": "SIMSEK",
+          "word": "8A"
+        },
+        {
+          "guess": "HERALD",
+          "word": "3A"
+        },
+        {
+          "guess": "EXPRESS",
+          "word": "1A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 7
+    },
+    {
+      "attempts": [
+        {
+          "guess": "BIRAC",
+          "word": "2D"
+        },
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        },
+        {
+          "guess": "EXPRESS",
+          "word": "1A"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "BARCELONA",
+          "word": "7A"
+        },
+        {
+          "guess": "SIMSEK",
+          "word": "8A"
+        },
+        {
+          "guess": "PIBOS",
+          "word": "2D"
+        },
+        {
+          "guess": "HINDUZ",
+          "word": "3A"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "4D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 5
+    }
+  ],
+  "puzzle_id": "loop-4",
+  "words": [
+    {
+      "answer": "EXPRESS",
+      "clue": "Second half of the Indian publication reporting on the cricketer",
+      "col": 3,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Former England cricketer accused of sexual assault and spiking drinks",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUwtdUttS3FGWmhLMG5pbU5UdDA0V0VoUElENVZoa3dZR090ZXVFaFNVTm82cDh4T1VMVE9BNVp3LWJIRG5fTXlsQWJzcTFMbV9OU3lLUXVPNTU5NXFZcFFpMVkya0dTcWdwUjBzNnJjZlctckJsMmNERm5sRVVBRldIRUFrcUIzWXU3cDRMYTU4VGVzNDVkSWx3Ry1OWm53Q1FnQTBGMEpQOTV5RU5FOTBJY2IxX3FxUmEtN1VHU0dlZG_SAcoBQVVfeXFMTkZDbVdyMFUwb3lXNWMxUURRcDFDS29sX2hfOXFINVBzWlhjYmd5UTdsUGZVbmRWVVprSTVSLU55Z3B3bTdpN0tYMUkxbHVKYUduS2FEdDdZN1gtcEZXQ1kzYXpSclBqckZaOGZBQy1lNkZFR0g5eC05UHhqemV5aVVLZkJyVXBPZjJfMHUzeFMxUGhsRDJzcks2TXVSN2xFUWpHRjJuOEFXVzZtSUVxTXRoc3N0Y2hEMGdQSWhDdm9BTVZUU0V2VFE0Zw?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "PRESS",
+      "clue": "Bureau releasing the ₹1 Lakh Crore RDI Fund details",
+      "col": 5,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "HERALD",
+      "clue": "Newspaper publishing the Bengaluru International Film Festival dates",
+      "col": 4,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "The 18th Bengaluru International Film Festival to be held from January 28 to February 5",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXy1zY1dpR0F3SXlSSFlNenctSTVBNkcxRTFTcVlDY01KM2NqX194VElDMDctZ2RWX1I3TzBRRnk1Q3pqZDE0bjFkMmxGcXhYdW1FVHpfeVBLNVNHNWF6MWVKOWpUeWVvYzF2NW5ScXdodEpPZktVNjRsNTNPMl9UV3pvNnJVOTBfeWY1dnhXajJocnRTSWZtMkhhUXNTLVBQWGU0MjRQLTNJMWpCZnZvMnJwOHNxRmg5d1F5d0pDeWFKdnJha2tMV0NLUG9NbDdUdG14MldFOUhXZU5kT2t1ZlQ1bHc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "DECCAN",
+      "clue": "First half of the newspaper covering the 18th Bengaluru film event",
+      "col": 9,
+      "direction": "down",
+      "id": "4D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "The 18th Bengaluru International Film Festival to be held from January 28 to February 5",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXy1zY1dpR0F3SXlSSFlNenctSTVBNkcxRTFTcVlDY01KM2NqX194VElDMDctZ2RWX1I3TzBRRnk1Q3pqZDE0bjFkMmxGcXhYdW1FVHpfeVBLNVNHNWF6MWVKOWpUeWVvYzF2NW5ScXdodEpPZktVNjRsNTNPMl9UV3pvNnJVOTBfeWY1dnhXajJocnRTSWZtMkhhUXNTLVBQWGU0MjRQLTNJMWpCZnZvMnJwOHNxRmg5d1F5d0pDeWFKdnJha2tMV0NLUG9NbDdUdG14MldFOUhXZU5kT2t1ZlQ1bHc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "What Maybelline and Spotify brought to the stage in India",
+      "col": 3,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FjMTZ4MHd4Wk5ia2NNWWVxeE1BdEZCODZmdFZNU1RWNlF5WXdjcE5xY1VUcUxDY0VDYUVRNEdzamFadUJtWWpjbmhFb29RNnFUeVlsTXg5LUJERzhIbVFqeDIwbzMzNkhqLUpZUWJRUllvVEZ3RVQwV2lPdFN5VGttbkxhSWNTNDFnVGl4TGVxV2lYT0VkLWVXTVVqOFlTQ2JTRU82X2ZBbVZnejZzVDR0cE92WmJ6RlExUFNLTVM0VEh1Z3c?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "CRORE",
+      "clue": "Unit for the ₹2,000 rollout through TDB",
+      "col": 7,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "BARCELONA",
+      "clue": "Club taking centre stage at the 14th Catalan Football Stars Gala",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "FC Barcelona takes centre stage at 14th Catalan Football Stars Gala",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDdHZXVXay1UcFVieGhfbVU3MExYWjFkalRSdTRkNWdra0pzV0JsSDVlVDNIUlQ0M213bFo2SW50QXAyQXlTb09KcURRQW9oWFg1UlVIOWg0WEFkSzlvbXpoSlc3MHBZWWI4VGFNbkw4VGdxNjJTZ1R1bzYySFpzcFlRX0NnNmlkZU8tNkY3Yk1UNG9EaUZfdTZWV3RBVGUtRnhETWd4M0MxNUhjNmwyVDI1UFhCMnM?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "SIMSEK",
+      "clue": "Tommy appointed Head Physiotherapist of Indian Men’s Cricket Team",
+      "col": 3,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Tommy Simsek appointed Head Physiotherapist of Indian Men’s Cricket Team",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2RhRGhwZVFzX0VyRDg0MDRSNDFpR01YSWpsZmlDRWdXU3NUNUJUVFFSTUoxUkFsOVFIUWpzLVdqRC1leUhPWERNM0t5WnVlNzNZeVBmODk2WVNQVDRlRmlIMm1TaHNuNTA0SmkxMDF0UVNhWmR3M2M0NUN2TEZZd3UweXBRZ19zZG9tSjFlUWZQMWpIRGIzVFBQek9wNFRrcGVWMFV0WQ?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

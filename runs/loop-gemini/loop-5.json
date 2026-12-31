@@ -1,0 +1,238 @@
+{
+  "grid": [
+    "###REVIEW",
+    "#M####N##",
+    "#A#HINDU#",
+    "#G####I##",
+    "#AUTOCAR#",
+    "#Z###R###",
+    "FIVE#O###",
+    "#N##BRUT#",
+    "#E###E###"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-31",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "HINDU",
+          "word": "4A"
+        },
+        {
+          "guess": "FIVE",
+          "word": "7A"
+        },
+        {
+          "guess": "REVIEW",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "2D"
+        },
+        {
+          "guess": "RUPEE",
+          "word": "6D"
+        },
+        {
+          "guess": "BRUT",
+          "word": "8A"
+        },
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        },
+        {
+          "guess": "BRUT",
+          "word": "8A"
+        },
+        {
+          "guess": "REVIEW",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "2D"
+        },
+        {
+          "guess": "FIVE",
+          "word": "7A"
+        },
+        {
+          "guess": "MAGAZINE",
+          "word": "3D"
+        },
+        {
+          "guess": "HINDU",
+          "word": "4A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 7
+    },
+    {
+      "attempts": [
+        {
+          "guess": "REVIEW",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "2D"
+        },
+        {
+          "guess": "AUTOCAR",
+          "word": "5A"
+        },
+        {
+          "guess": "CRORE",
+          "word": "6D"
+        },
+        {
+          "guess": "FIVE",
+          "word": "7A"
+        },
+        {
+          "guess": "BRUT",
+          "word": "8A"
+        },
+        {
+          "guess": "HINDU",
+          "word": "4A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 7
+    }
+  ],
+  "puzzle_id": "loop-5",
+  "words": [
+    {
+      "answer": "REVIEW",
+      "clue": "2026 assessment where healthcare bets on AI evolve",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "2026 Review: From apps to AI, healthcare bets evolve",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNqV0lQTFJlNFF0UXRST043SnJxeS1weFd2MjJFV0puYXFBdk1lNkJrQnBtZUd3cms3SjQxb0tkTk96M0xkbnNNc2hWN0FoLVRRSkZjZ1lkUmlxYnpKcTNka01aWmdsdmFyRm84N2o2a0NXOVc4cDJUXzFJTmw4UXZ0VlE3cld5UEdmU2RjWF9sMnZZYm5oYzhBZ3dfbUR0bFNvbVVJZ0RVblFUVzMyQURreGFXRlgzNDladjBuSnNacEh30gHKAUFVX3lxTE9sOHhHdDU5X3AyaU56Q0hVRHFENEJhQnVZTXhkX0NxdVVMajIzckUtZEFoOEptUGdva3gxcjlLNTE4OWdrRVdPMHJNZjBaQ0ltRGZReTlLUnMwRTRFS3ZuTVpWZEVyWU85Sm52SjZLUHBkS3RtelVQQUlid3A1U1ZuWUZaRklPTWFuYm9raFJDMC1VSmx1VVhKaVRWckUxZWpPaEZoYUJTVVlOR00ySno5QkZxS29oeERCWm9tMDAxNHFTWWoydVV0bHc?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "Country whose enterprise head writes on big AI opportunities",
+      "col": 7,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Small Bets — OpenAI India's enterprise head writes on India Inc’s big AI opportunity",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlVVQllFMEdPUTU3LXVPVS1fRnpXb0hpWHBaazRmbENObzk3QUNNVENiZ01NbzBwYUlhb1hucVRTdE5ad2RkSXpYX0VUc2xUWWxNMEdKZ29FRkFsazFZekZZSUVnLVp6WkFQWVpVdjV0aldKaGdqdmI1QnBYdlNVRUJaLVpFNndMNW9fWXlrd3pfOXU2N3daLWRGQ2txT0Z6bmdqU0hCYzAzYzhGYks2VTRQckY3WGpMSC1HcWR5VEHSAcYBQVVfeXFMTXZwZ05ScWdrQ1Bob2QtYUxUMUFYYzBjaUNKY3paTFlhZGs2a2xLRk5xM09oUDdIeHotY3F3NWUzblZjdWg0Y1NHeE9CUFkxNTdvM1E1c1pFWWhLTVNUQWlhWlFjMHBfY1psenM1dlBWa3llbG1FNVMyVlFkUjdoeFVXTVQydG5YbTE5VTNoWU55ai1FS21SX3RNREhyNkNXelExVW5RQW9ONUFIMUtTNUYyeW9MX1M4RkpXNEd2QjlBSnM4Y0JB?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "MAGAZINE",
+      "clue": "Open publication covering Dubai gathering with Pakistani artistes",
+      "col": 2,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Film Workers' Body Slams Neetu Kapoor, Bollywood Celebrities Over Dubai Gathering With Pakistani Artistes",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaVYwTjF4eV83UG53ZEd5ZE9EQ3piSTZIWHQ4TnZmTXp0MXpMM0t4MGMxSDd2U3h0Vkl0YXZ1cW9RWmlfRk1KUkxSZXN1dWxwSDVoRVdZWUk3TTVNeU91ZWp4amtqNmFEbWo1TUljam5hQmtLVVJIQ2JUdFJXdE5OWlVpT05NOEtnbEpOMEJ1Q1UzcFAtSHNUREllMHltZmhfUUtRY19WdF83Y011bmNwTlMzVFN0YUgxbHl5NG9VUVlBNmQ4OG5kcFJxdUozTEozbFJ4VHlFMmZBb3ZrYnc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "Newspaper reporting Kane Williamson's knighting for cricket",
+      "col": 4,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXNVNFJac3VqOWtvUnhvanpUVUtOLW1DTzZ6eWFOTWNHRGc4TjUwdnBRSVhoMlprdDB1WmJ3cEpMWkhVOVQ3aFhYVEhfM3dZSkJZTUxlZ0RPdW9zeGRTbWxaMmxrVXJkbV9PZTZqNHBzM3pYSlZMM2xaWHlGSEE0N0Fnc25MeV9yVU1EeHYzQWtyWUE3WkhJWHd2ZXltVGpwd3g1TDBsUURsdnJrNkZtMms1V3NvYXJybjc0LW1IbVRrb2fSAcoBQVVfeXFMT29LdTJqczRjY0xLSTZWVWNfQkE2bC1LWU1hRDZvUVFGdXFsSmNqZjI2WjROZ0xWb1ZmWUJXc2wwSXM2Y083VHAzQ1hENVZKN2NDMlp6MFZvZGtka01Wc2Q0QUQ5Mlh5VzVCcW1iS3NDamRNbGd1Zm1pWWRpT0RFSjZIcjhzZXg0bTl4QmF6cHhwYjY4RDFkM1ZoYTJBVHBZdWlCU2JYMXhhSVQyTDR1dmVmY2p4dTZlUHZXeFVQVUtPQnlkSjl2MkRFUQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "AUTOCAR",
+      "clue": "Professional publication covering components moving up the value chain",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "India's Auto Component Industry Moves Up the Value Chain, Eyes Global Technology Leadership",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPal9yaWJMU1pmZDJlQXVzbFNxeHItckhwYUtfZU9KUmExVGxBZGtObjF3SFBLdlBqakJfS3Q4T1NVWGxHTmJlRnhhTFhUSXRNUi1sQ05jUDA1ZlNuWHBXaFBjQ09BMjk4bVdFbzJqcGx0cjhfam9yM2EzZnNveDVPR1ZpWXlyUkI1Z0U4cWRGNmNVZWUzaWpic04yczZKTm9BZE5fdG1SbU43WC04blFsMGlnUnhyQmkxQU1NQXJNMnp3X1k4SWVqR1p4TdIB0wFBVV95cUxNY0JZdVBjanJJTWc2ai11aXNKWktwTXd2dV9uTlY0NzVtR0RtaTRaLTZMSVJYdldNdzJ4ZU92eWNuemJaUng0RU5RM0VPZ05KWE5aQURVTzRreXV4Qy1lNktIM2NaNUlNUHBlWC1GVkVrLUdLTjd3dkt6WUMtcjZIa0hrRGVXb0ZidFhMWFFBRjRxSlRoNkZyYU1vajJXcDRoWWZoUW9aQjJtY1JlS3p3MlZEVjBkZHRGOTd2WTRPNEtGSkt6dVlrVDBkcTFFeVJfZXlv?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "CRORE",
+      "clue": "Currency unit mentioned in John Abraham's filmmaking budget",
+      "col": 6,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "\"Rs 100 Crore Film Can Be Made For Rs 30-35 Crore\": John Abraham Backs AI In Filmmaking",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd05XQ2dHa1UyeTJYM2ZKUFhmTTd1NjdxLURCdUJHYjZKbVoxX01sNDBPajNZM3VFZGlLZ2lxQUxuNURlUjZGVDdPam85Ylp5Q0V3ZDYwQ0Zha2FYS3UtSV82WXhNNElSSnMyeDJIVVBGYmVlOGxhanl1a0JyQ2xuRjcxSHJRemstMWc2T1MzeEhhLTVQNjNmUEdHc2x0YjV4MDNSaHA4S3cxZGY2WFpsc003ZTRTcWg5RTlCRjBYbEJuUEZra0HSAc4BQVVfeXFMUFdjNW4za0EzQk9tdXI3S0k5N2pyTzhONHEzc2lobDJfZGpCZW5QMXNrVXFqTm90QTJnQmFCdkJ5SGk3QVZhMU8yTzRhSnNzbmItcE1hT0JPbW9QNEdjSFVCR3VlU2RYcDlDemNueVZQUDY4MHIwUEFOc0swYmJNc0dQZXdmd0tad2xwNTd6X2R4Rm5ndEVoTzhFbzdfUUh1Q3JsczktenRFRlFkUzYycEk5NDRJN3R4dG4zSmhsVFJjYWdDMXJxTmRmVVNXeWc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "FIVE",
+      "clue": "Number of football quiz questions in BBC's series",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Five in Five: Football quiz No 136",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQS0tM0ZuLUtLTnhfbWhtSTlmR0drajQ5d1hONVR6d0xaRzItc01pSTgzdXhnWHFPc01oY0J3MHF3c0N2QnBFYzhRUllUcnNnMW5uQm1pbmEzUHgyX0hhbXRHOVdBSWp4?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "BRUT",
+      "clue": "Plate publisher ranking controversial celebrity food takes",
+      "col": 5,
+      "direction": "across",
+      "id": "8A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "The 7 most controversial celebrity food takes on Brut Plate, ranked",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXg2dzM5cjYyQnhHa3pTc0VPTHY2NmpnczBaN21HdThHWjNqaXdYUlRLUHI0LVY3dmNxQndXQUl5MUdyUHR3SWE3SElMaHRHd1E4OVdBcVlPeUxkU1RiZlUyRzNjVTZwSkhsYVYtR0lvelRhMHBYVTNCcUVmanZid2ZsMFZXVkdQMnlaOUlSQzk2S3pZam14U0Q2OXFpN2xDeFgtV3hRMnZlV3JZdDVQbFFZeU1yQTQ2UHRfTUZHanpkbTc0QldENWhR?oc=5"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "grid": [
+    "#CRORE###",
+    "#R######I",
+    "TILAK###N",
+    "#C#S##F#D",
+    "#KOIMOI#I",
+    "#E#A##L#A",
+    "#T##WOMEN",
+    "#########",
+    "#########"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-26",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "TILAK",
+          "word": "3A"
+        },
+        {
+          "guess": "WOMEN",
+          "word": "7A"
+        },
+        {
+          "guess": "CRORE",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "2D"
+        },
+        {
+          "guess": "ASIA",
+          "word": "4D"
+        },
+        {
+          "guess": "FILM",
+          "word": "5D"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "CRORE",
+          "word": "1A"
+        },
+        {
+          "guess": "FILM",
+          "word": "5D"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "2D"
+        },
+        {
+          "guess": "TILAK",
+          "word": "3A"
+        },
+        {
+          "guess": "ASIA",
+          "word": "4D"
+        },
+        {
+          "guess": "WOMEN",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "INDIAN",
+          "word": "2D"
+        },
+        {
+          "guess": "ASIA",
+          "word": "4D"
+        },
+        {
+          "guess": "CRORE",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "TILAK",
+          "word": "3A"
+        },
+        {
+          "guess": "FILM",
+          "word": "5D"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "WOMEN",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 6
+    }
+  ],
+  "puzzle_id": "final-3",
+  "words": [
+    {
+      "answer": "CRORE",
+      "clue": "…Khan's Film Falls Short Of Rs 200 ____ Mark, Earns Rs 188 ____ Worldwide NDTV",
+      "col": 2,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "King Box Office Collection Day 2: Shah Rukh Khan's Film Falls Short Of Rs 200 Crore Mark, Earns Rs 188 Crore Worldwide",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQzlJaXhwNjFFdXU0N0FIeDNGOWdHZHphSkZHRHZYZTA5SlBTY2kwRmRORzJpMGdTTmlUSkFENkFqemFHV1pUTV9LRGlIS0Vra01RZzFkbHJfcUNzNXJKT2pCT0U5TXR5TlY0Q01RWjktSF9ZUG1mMEJpV0FLdHJ1bDljQnBJdUtrdWp4LXRpRUxrM2E3VkNLNTJibVdUX1M0Qi1TNVFjRHpoSVk3c0J5U0htNlNST2VIWm5hYU5GM19QWnY5UzNGX1BFX1RmTnB3d3pRTWxMVlVDTHk1ZC0zZ00yNXVSQ3RLdVHSAfIBQVVfeXFMT3RjLVU5N25Ecl9JY1VzYmtzbV9fWERVM1J5Ukc3VGozWFlkUzdYQ3NNaVpLY2VtSy1rRlZzUldqcUp6cWJLZi03UGt1anJNS0FkcVlKSVVybmc5NHE1SHNfNXFUeWhvR3J2eUd4aWVqLTA2MUhmc2N0d1VzcUdjZzNlckxYN29pLXctLV9ZV0cyOFdiajFSUzJubUZuTThDeHNwcmhFd011d0tQd0xmelJ1VTBjdS1BUm5Lb3BPd0NSSWlOMTNYSDY4dkdnTEFpRUNRaS1Sb0lsZXRuOWtHTFY4MHFxUUphcmRia3h1X3kzZXc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "CRICKET",
+      "clue": "____ Stats",
+      "col": 2,
+      "direction": "down",
+      "id": "1D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "Cricket Stats - Surrey Women vs Nottinghamshire Women at London 2027 Cricket Insights",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkZoTURrNVQ4akdmQ3piTTdzcTkyd1RoOUV6QkR3N0dmdEplbUZpU20xRlZMVUVrVzZ3a0xycG1aYXZvOUJRNEN3dnR4V3JyLXZDUlVMYkFqc3M0bUNKT0tfTGVXT2N2ZkpZTVdOTGo0d1g5aFpTaGRzbXpTWVpUdlZGcGFnUFJrNWduMXRDNngyLVdKcjBHQVpaNWRQSzBtWms4?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIAN",
+      "clue": "____ politics in 2026: The battles that will shape the coming year — and 2029",
+      "col": 9,
+      "direction": "down",
+      "id": "2D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "Indian politics in 2026: The battles that will shape the coming year — and 2029",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOXlRU2dsd3RkYXlVUlFkRzMyREU0djNEMTl3amE3Y1VVTmdkNDdQaUYzTmVvSG5BZkg0SWZ0Z2didHNGdGxwZ0FHWE5YWUxCUVR0dU5HeHJPbGE4NjBZYk9rVHZDQ09rSXZRN3FNcVdwQUtRbDRnb2w0eXYyeURWZVl4WDdjNm55MkNqeGhWWG1KbjlQSGJBYmVrcDd6eWY0LS1OQ2dTWVdZR0ltLTRSY0tRUkl3OHpLUm9JTDlnMFFSVWhfOXA1eVd5ZXprMjhJWFdRdzJBMi1ORm5pMWFWSWE0Uy3SAesBQVVfeXFMT2RsZzdBX2p1QVEwZUpmX2E1Wmpvd2ZodGFhMFc1dXpqMmJuc1dpeDdfZlhCRVJMOWw1Rjd2LVU2ZHV5YTdyTHEyT1ZnLTJxMUMwUjZlWmRfdzMxdF9Vb3hXWk1yQmNfdGhYeTN2WGYwYzlGWVg1bWE2RFZYS0NabUJkLTlBTVJ5Ulc2cEN4OEZMOWlkWG1WeVBkSHlVbVR3OFNxa1B1N013RWtSTzFXMlBxS1ktVlZDMm8xb0xoZ1RzUjBaZzctMEtHRm1LWU9BZEdpQXREWWlZLTgwOHAyRXN6NV9Ubi1PN3dVUQ?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "TILAK",
+      "clue": "____ Varma targets ICC Men's Cricket World Cup 2027 berth",
+      "col": 1,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "Tilak Varma targets ICC Men's Cricket World Cup 2027 berth",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0ZzZG40WDUtaDJ0UXFWX1dMWmZxOTBISFdIeGEwdThUeDNTM0RHX1NtVVQ4MThYQnZTTjZndXlpX0x6UTZ6czgtNHBBN0R3ZnRqeG9xeFZ1aU1UMFVxamJnTzZQWG5fU1lrRGpVZjZqaUhOLU5hTmN4Ym5KZHZmeVZxb1VLbXZKVy02NzJoWHBhTlV3Q01zV1BFcnpjUndLX3NVNEFtUUdSUUJGY2pjSkdnZmdTRnBOV3pXVzEwdDBVdGJSZ1k3VVhB?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "ASIA",
+      "clue": "West ____ crisis shapes India's energy landscape in 2026 as…",
+      "col": 4,
+      "direction": "down",
+      "id": "4D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOTViNWJacWRYRTF0SS1zUkdhRmxoWVRfWEZaT3ZEZldjaGV5REUzM1Z6YUllbXc5dzFVZV9JOWFKRzJuS2ZIZ280NXFwSHB6VHNfcmNBVHROTldLS0xDV2hUSF9jUVMtQURkUGlFMk92RENvUEt6NHVPNmhUWU45Z3pINTZZczdILWJCaF9RdWlqZTNpTmFKc2lfeklqNUlTTGMwRE5vdHNobW9QRGxndkVwNWc4dU5TZzhVWG1jWHZsajI5aWJxMlJaQVVNeDQ5a0dxVjd4TkRIMV9ZcGJ6UWk3SFRNUkhZT2dVSjNPWV9aM0FESW5qSEpzS0NUVFlpZmln?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "FILM",
+      "clue": "M-____ Review: A Magic Lantern That Turns Your 5D Mark…",
+      "col": 7,
+      "direction": "down",
+      "id": "5D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "M-Film Review: A Magic Lantern That Turns Your 5D Mark II into a “Film” Camera",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHlnRzJsbkR6OXRhdjlNeHdER2xNUHFEMFpKYVpfeThaeGRTR1ZJb05zSEh6ZXJCRW44OFpKaGR6MzVieEVZU0tjdDZ1czllcHpiUV9SbkJ2WjdFbGo1Z1RwZEduZjF2a2JYQVdCemxKbU1WMzZmN2FuNEVXRXlyN3Jn?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "KOIMOI",
+      "clue": "____",
+      "col": 2,
+      "direction": "across",
+      "id": "6A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "King North America Box Office: Becomes Bollywood's 6th Highest-Grossing Film Of 2026 In Just 2 Days!",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFNxMVdHYVVBcE8tcFJJdDBfY3lEOFJWczhENG1lWkp5emlvN2YtRG9ld0JPLTlSNVlITDF6dEt1dVhwc0xDZUVfaUdYS29UNFJqSHZiNzhCUUlOaVVST2Fnc3lfZXJPRXBOQVJ6dkkxM09YSDZiNDk1cVAtNk9Ud09vWDNMUDFrc0x5MWxxVEg5MnVTVXBqSURRY2hYVFR1MlZuNVo1Q0F1ajB5MWVva1NqZ2ktNUVfRjRRS05qTEVaR2pZWVl6SmdjQ2k?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "WOMEN",
+      "clue": "Cricket Stats - Surrey ____ vs Nottinghamshire ____ at London 2027 Cricket Insights",
+      "col": 5,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-26",
+        "title": "Cricket Stats - Surrey Women vs Nottinghamshire Women at London 2027 Cricket Insights",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkZoTURrNVQ4akdmQ3piTTdzcTkyd1RoOUV6QkR3N0dmdEplbUZpU20xRlZMVUVrVzZ3a0xycG1aYXZvOUJRNEN3dnR4V3JyLXZDUlVMYkFqc3M0bUNKT0tfTGVXT2N2ZkpZTVdOTGo0d1g5aFpTaGRzbXpTWVpUdlZGcGFnUFJrNWduMXRDNngyLVdKcjBHQVpaNWRQSzBtWms4?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

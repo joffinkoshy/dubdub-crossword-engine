@@ -1,0 +1,258 @@
+{
+  "baseline": {
+    "checker_failures": [],
+    "final_params": {
+      "clue_directness": 0.65,
+      "crossing": false,
+      "headline_share": 0.45,
+      "min_clue_overlap": 2,
+      "quickwins": false,
+      "topic_mix": {
+        "current_affairs": 2,
+        "entertainment": 3,
+        "sports": 3
+      }
+    },
+    "in_target": 6,
+    "overall_avg": 5.2,
+    "per_persona_avg": {
+      "current_affairs_fan": 5.0,
+      "entertainment_fan": 4.8,
+      "sports_fan": 5.8
+    },
+    "rounds": [
+      {
+        "current_affairs_fan": 3,
+        "entertainment_fan": 3,
+        "sports_fan": 5
+      },
+      {
+        "current_affairs_fan": 4,
+        "entertainment_fan": 4,
+        "sports_fan": 4
+      },
+      {
+        "current_affairs_fan": 6,
+        "entertainment_fan": 5,
+        "sports_fan": 5
+      },
+      {
+        "current_affairs_fan": 5,
+        "entertainment_fan": 5,
+        "sports_fan": 8
+      },
+      {
+        "current_affairs_fan": 7,
+        "entertainment_fan": 7,
+        "sports_fan": 7
+      }
+    ]
+  },
+  "both": {
+    "checker_failures": [],
+    "final_params": {
+      "clue_directness": 0.63,
+      "crossing": true,
+      "headline_share": 0.41,
+      "min_clue_overlap": 2,
+      "quickwins": true,
+      "topic_mix": {
+        "current_affairs": 3,
+        "entertainment": 2,
+        "sports": 3
+      }
+    },
+    "in_target": 4,
+    "overall_avg": 5.87,
+    "per_persona_avg": {
+      "current_affairs_fan": 5.8,
+      "entertainment_fan": 5.4,
+      "sports_fan": 6.4
+    },
+    "rounds": [
+      {
+        "current_affairs_fan": 8,
+        "entertainment_fan": 8,
+        "sports_fan": 8
+      },
+      {
+        "current_affairs_fan": 3,
+        "entertainment_fan": 5,
+        "sports_fan": 6
+      },
+      {
+        "current_affairs_fan": 6,
+        "entertainment_fan": 4,
+        "sports_fan": 4
+      },
+      {
+        "current_affairs_fan": 4,
+        "entertainment_fan": 2,
+        "sports_fan": 6
+      },
+      {
+        "current_affairs_fan": 8,
+        "entertainment_fan": 8,
+        "sports_fan": 8
+      }
+    ]
+  },
+  "crossing": {
+    "checker_failures": [],
+    "final_params": {
+      "clue_directness": 0.65,
+      "crossing": true,
+      "headline_share": 0.45,
+      "min_clue_overlap": 2,
+      "quickwins": false,
+      "topic_mix": {
+        "current_affairs": 2,
+        "entertainment": 3,
+        "sports": 3
+      }
+    },
+    "in_target": 7,
+    "overall_avg": 5.53,
+    "per_persona_avg": {
+      "current_affairs_fan": 5.2,
+      "entertainment_fan": 5.2,
+      "sports_fan": 6.2
+    },
+    "rounds": [
+      {
+        "current_affairs_fan": 3,
+        "entertainment_fan": 4,
+        "sports_fan": 5
+      },
+      {
+        "current_affairs_fan": 4,
+        "entertainment_fan": 4,
+        "sports_fan": 5
+      },
+      {
+        "current_affairs_fan": 6,
+        "entertainment_fan": 5,
+        "sports_fan": 5
+      },
+      {
+        "current_affairs_fan": 5,
+        "entertainment_fan": 5,
+        "sports_fan": 8
+      },
+      {
+        "current_affairs_fan": 8,
+        "entertainment_fan": 8,
+        "sports_fan": 8
+      }
+    ]
+  },
+  "non_fallback": {
+    "baseline": {
+      "fallback_rounds": [
+        5
+      ],
+      "in_target": 6,
+      "in_target_of": 12,
+      "overall_avg": 4.75,
+      "per_persona_avg": {
+        "current_affairs_fan": 4.5,
+        "entertainment_fan": 4.25,
+        "sports_fan": 5.5
+      },
+      "rounds_n": 4
+    },
+    "both": {
+      "fallback_rounds": [
+        1,
+        5
+      ],
+      "in_target": 4,
+      "in_target_of": 9,
+      "overall_avg": 4.44,
+      "per_persona_avg": {
+        "current_affairs_fan": 4.33,
+        "entertainment_fan": 3.67,
+        "sports_fan": 5.33
+      },
+      "rounds_n": 3
+    },
+    "crossing": {
+      "fallback_rounds": [
+        5
+      ],
+      "in_target": 7,
+      "in_target_of": 12,
+      "overall_avg": 4.92,
+      "per_persona_avg": {
+        "current_affairs_fan": 4.5,
+        "entertainment_fan": 4.5,
+        "sports_fan": 5.75
+      },
+      "rounds_n": 4
+    },
+    "quickwins": {
+      "fallback_rounds": [
+        1,
+        5
+      ],
+      "in_target": 4,
+      "in_target_of": 9,
+      "overall_avg": 4.44,
+      "per_persona_avg": {
+        "current_affairs_fan": 4.33,
+        "entertainment_fan": 3.67,
+        "sports_fan": 5.33
+      },
+      "rounds_n": 3
+    }
+  },
+  "quickwins": {
+    "checker_failures": [],
+    "final_params": {
+      "clue_directness": 0.63,
+      "crossing": false,
+      "headline_share": 0.41,
+      "min_clue_overlap": 2,
+      "quickwins": true,
+      "topic_mix": {
+        "current_affairs": 3,
+        "entertainment": 2,
+        "sports": 3
+      }
+    },
+    "in_target": 4,
+    "overall_avg": 5.67,
+    "per_persona_avg": {
+      "current_affairs_fan": 5.6,
+      "entertainment_fan": 5.2,
+      "sports_fan": 6.2
+    },
+    "rounds": [
+      {
+        "current_affairs_fan": 8,
+        "entertainment_fan": 8,
+        "sports_fan": 8
+      },
+      {
+        "current_affairs_fan": 3,
+        "entertainment_fan": 5,
+        "sports_fan": 6
+      },
+      {
+        "current_affairs_fan": 6,
+        "entertainment_fan": 4,
+        "sports_fan": 4
+      },
+      {
+        "current_affairs_fan": 4,
+        "entertainment_fan": 2,
+        "sports_fan": 6
+      },
+      {
+        "current_affairs_fan": 7,
+        "entertainment_fan": 7,
+        "sports_fan": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "grid": [
+    "TECHNICA#",
+    "##R######",
+    "##INDIAN#",
+    "P#C######",
+    "R#INDIA##",
+    "E#N###SKY",
+    "S#F###K##",
+    "SPORTS###",
+    "#########"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-29",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "current_affairs_fan",
+      "words_solved": 0
+    }
+  ],
+  "puzzle_id": "loop-3",
+  "words": [
+    {
+      "answer": "TECHNICA",
+      "clue": "Film ____: Our top picks for the best films of 2026",
+      "col": 1,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Film Technica: Our top picks for the best films of 2026",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjJkSG0xZmMyM0xwN2JSRWY2ZmdPaUxvZUhjVmFLRHdDeHp1UnFfQ0JyZzV0czFlWWpSRTJKOFFsTnAtck9IaEp0alk3MXJHZi1JLWJmM0lQbXR4Y1lYYm83QndfTEh5OWVDdlphNG9HY2pmQTBveHgzektQMVV0eUtZZlJNcDhFdW5xYzZNWkdaTHlaU0RkQXNobw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "CRICINFO",
+      "clue": "Source for Boxing Day Test scores",
+      "col": 3,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "The Beigeification of the MCG and the Boxing Day Test",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMS0zQnVZdy03LVJsWXp2N0t2WDliTDRvVXJHOVRYcWlwWnA4NlNXNWVBdlpwZDBrSW5uWTBjbnFnTkhfQkh4RnI3a0FXdThEeHJYbXFvZTAxbjRHb3Q3QUtVNjJhdWZlUGo0dDkwamR3X2k1REJ4aHdCOXlvVkhEenJLWTFhZUZNZkhqemVxbkptRXl2dFhxaVpTbk14a1EyME1UTnZNeXl6bHRGMmxGM2N4WjJFUDhHZlFlcFNOUGVVZWpHSGppaUhMQWhCUdIB3wFBVV95cUxQa0NXcTMtRnNFMzdNSGRrVENjX1NMSTZ6SDZteXJQc2hDSkF2ZTBFVnVZUjFKOUdqTEI3YjRYOEJoTlc2RUJ3N0hYMlV3bzJXYVo4LUt6dUVMbUk4TTJ5eVdBMDBGLTFrY0NfOTFqaGkwelF3UEdOckxSb3ZMUHBtbzV4WFhEVTFDQVRha0czNkNQclY0UGxzb29UbTdrTG03Y3ptbVpZN19lS0FCdVJzNEJ0VzktY1hXbUlOd0FjcGt2Z3BnWjJMTUxBQkgzU2NUZWRJTDV6QTBzZFQxbTVJ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIAN",
+      "clue": "US visa woes to AI layoffs: 72% of ____ techies willing to switch careers Business…",
+      "col": 3,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNoQ01PazBMU3luNG1IVlZENlF0MkNmcmJoMlZIb0dWX2RHd3VWMXk2V1NhVWpQOEY3MEFBQzVtWW1QeWtGSklUT281V1k5bmlIbFhnUk9LV2tHaG9icElkSEVOYVFfaHVHS0VIOTNJYkU0TjdtaXI5bk9pWFlkbTNuT25GYUxDQTZrUVBPbTlpbnN5eE9ocE9qei02R09BdE1MWFdpMll3Q0xMSXc1MXhlX3ZlVU4tWkVGdUlOeHo2Ujh1Zmx5QTJ2cjBWS0ZiLXFnMGFB0gHbAUFVX3lxTE5NMXZDaEdldEdGT1NKcjhTOHRQaVNzM1RHVWQ3aW1NeHBKMjl5UGZxdXVZY2NfT01Cb1NnMzV0ZWI0X3dzaGJ2NTFwVU1IOVkxVjJhd05NbUhCaks0cTBKekMxa3BQai1CTTgwMC1oRTlxTGtNYTUyaDlDRFprZjZ2bDZaTDFoOW1NbTNwckxGbENzc054bWt0NDQ4c0tUaUROckl5emszQ05mbFZIZGQ3ZGVmd2lrWWtZTWVjUUNjTE1uTjM2Z09GNnh2ZjVXRF9UbElnaXpjb1lLVQ?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "PRESS",
+      "clue": "PIB's 2024 announcement",
+      "col": 1,
+      "direction": "down",
+      "id": "4D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "PIB Backgrounder",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1VkMHpxM0ZhSVM2TUVXZWlvd1Zsbk1WREo0ZG9BcExweEstVU5YeDFQM0RjME5CaFhKX1htTFBEbENSQ210RjdSbDhVZ1hYMlBTeHVfbVBOUnlBWTgxbHRuaGhOSEhreWFfVl9PcWFmd3pXNG1iV1Blbm8xWFdKOFY2bGVmYmg5OUE?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "Ministry of Electronics and IT's AI chatbot jurisdiction",
+      "col": 3,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Deploying AI Chatbots in India: Key Rules and Safeguards for Businesses",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDBDNlJYNldldUlTMk8zZE5UUUZ3Q3hCZ1hQRXowNEEwa255b2RWUlZwMHBBZDhFLU5QVjFhYmtCU3FDUE5oQ2NpWTZ6U1k3VVp0Yzlxc0t3ZkJxQXpJTGwtM0hkLXhHcC1wTTV3Wkh1NmxCWUtkbHZPZDNJa1M1RlljMnB2RENlSFoxcElB?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "ASK",
+      "clue": "I combined ____ Maps and ____ Music to create a near-perfect road trip playlist",
+      "col": 7,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "I combined Ask Maps and Ask Music to create a near-perfect road trip playlist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3J6LTdiVXNYejJJbDBVUmpTR0RKb2I4Zm1BSWVuUG5RSjNBUTVZQ3NjajV6ZTYtZFlMbHplS0phb0hLUS1DQUxlVUhfX0txVzVaMDNrUW5IZ19zOTBscHFubzdZMmZyS2d6UXpoRUVPS0Y5VklRbnZpX3ZBMXRSZVhLSHZVcXlaUG9tVG8yMWU5T3pFSllMdw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "SKY",
+      "clue": "Broadcaster of the England‑South Africa Test podcast",
+      "col": 7,
+      "direction": "across",
+      "id": "7A",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Sky Cricket Podcast: What went wrong for England in second-Test defeat to South Africa?",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc21ZTlItck5pa09YbERsNFB4Sml4ZHZIYk0xR3dOekNKWlZ5Rmo3d1VHYWktR0paVC1NZkVXWWxjTXFoZkY1eEhJTGZvd0JpMnBTZVJxQlhEaDVsanRrXzVPWExqV3p5TE1HT3IyaHE5SFZsTDBuRGlzTGttS1dQcEdBZEZSdHlVM1Y5eXBJVnVFYmdrNEVnUlhacGN2U3hpVm5iWnlHQ01kRGpFYjJsRlFiQlVaUQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "SPORTS",
+      "clue": "Sky's live channel",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Live sport on Sky Sports over Christmas and New Year",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObVpST2RPMEtkcGd2bVRBdm5PM0Z1c0RUeUdUSjhsN3d2aTh2VExSWWJFVC1oTERfVkxJY09yd2lSLXE1QXhhNWJucjEtQUZTSjB5VUZaYk1CQ2JQYXRjRGhCTDZsc2pjQ3F0MmxZN2tzMGlGcmxUTGo3ZFJHSEZiZm52NUNMMC1vdkpsY0VlZDFiTWcyenFXMkNjc1RyZEFpdGFVdVk1a3BYNExFTS1NeHFVbHpSQzF5UjhoWkV6OFdrVDdvQ184cllOc2hjUWNHMEJPVVZPZkVobFl2bHlMSEFaaGJCaHRCeWdsSWs4VEVIQkZlQnpYLQ?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

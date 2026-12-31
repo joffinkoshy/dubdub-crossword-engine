@@ -1,0 +1,246 @@
+{
+  "grid": [
+    "###SCENE#",
+    "##M##X###",
+    "ARAB#P###",
+    "##G##R###",
+    "#VARIETY#",
+    "##Z##S#O#",
+    "#TIMES#R#",
+    "##N####K#",
+    "#TEST####"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-27",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "ARAB",
+          "word": "4A"
+        },
+        {
+          "guess": "YORK",
+          "word": "6D"
+        },
+        {
+          "guess": "TIMES",
+          "word": "7A"
+        },
+        {
+          "guess": "TEST",
+          "word": "8A"
+        },
+        {
+          "guess": "SCENE",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "SCENE",
+          "word": "1A"
+        },
+        {
+          "guess": "EXPRESS",
+          "word": "2D"
+        },
+        {
+          "guess": "VARIETY",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 3
+    },
+    {
+      "attempts": [
+        {
+          "guess": "MAGAZINE",
+          "word": "3D"
+        },
+        {
+          "guess": "SCENE",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "TEST",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 3
+    }
+  ],
+  "puzzle_id": "loop-1",
+  "words": [
+    {
+      "answer": "SCENE",
+      "clue": "____ cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYklSZ2p2SjNDUkxYUzJlcTYzZ2FBU3g1Z083bHV3bk5pTGU1VExtSm5hV2p2dzBVdllITXlMOUxmVWtHYk05QkxaaWw2aDQ3ck5hM09NV0I4OFpMLWpEczktdDdjaDhkNmszSFpOT3pJTEE5SS1TcUpUb2t2Rm9pcU9UbC1qcXZZSHl0WUsyU3BnekRnWl9KdllHSXBRblo2NDF6WGsyUUNsOG1naHpWajJR?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "EXPRESS",
+      "clue": "…Vamshi Paidipally film The Indian ____",
+      "col": 6,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1FZQmppcUg4N2NqY2txa2ZoeFMyTTVIT1BqOEw4Y0VZSkRqMWgxckhueENoYmNqSXJiU1oyejNGZ2lQbjhNWW9GSGNQRUhFYlZ0Z0JNVGRUOUZXbWlydzdvM2IzMzBrSEx0Ymt2SHYzeU5SOTFCb3oydkpOaXpkLWdSSTAwNW9leTVqYWtpUjgxNVE3RUN1Sko0M082enpYUS0wOXUtNl9ic3BsdU40enNSZmg3TjZoMmFXODJTbDlLSjdsOEtRd2hiUGt6em9mYk1nLUdta3HSAd8BQVVfeXFMT2xYLUpUUXJxSzJjT3FqazZKLUozdm5pMGpRdEJXY1BJbFZIQlhlVjh3eExKVU5mZUF6am5xMVhQYzlEdjduNENyczNfUURwekVOZ01oVzRCcl9QRy00OVFETHdLWE9IZ1JYNHhvcVhyUjhORkhla25CSUZNYW1EWnNQTHdKOHFaWVF4b3JvZXM0d1dVa1ZfcHA3bW5HYndoSjkzSjZMaTlUaWZSQUpqUTdod1FXREJIUlZmT2dVeDdWajJiQXVBQ0o0TDFCeERSUGpQM2ZDdXNPWHJYZkpVRQ?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "MAGAZINE",
+      "clue": "Best of 2026: What India’s Readers Found in Their Books Frontline ____",
+      "col": 3,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Best of 2026: What India’s Readers Found in Their Books",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3RwSF9ENWQweXZrOVRrYmlyOTRiaXdJQTBteGtCR1pMaTVidVZlWHQ4Yi1sTWFVN09JRXFYTXNFT3I3VWl4dE41SEl5QWlzbE85dVRQMEowOGtOS3ExTmlwUDRhaVVyaFZjWGtES250R2l2MG9aVTJWZkl4U0J6TXlUT0FHY3J6N2F6RmRsYjF5VU1oZ2RKbGhvVjRnTlFxdXVUd3BkTDFtQdIBsAFBVV95cUxORmpjd1MxbGMwTFliVV9rRVJMSVlZQzVKaHY5aHZNbDI2YkMwTWZ5UUQ5ZXY5cV9yZVpkdUEwWm5vN0w2WTdWMmZETGljb3ZUQmVvbWtOV2ZLOHhtMFRTc2FqM0c0WWE1LTc5RTlQWHQtclF2eFBmY0VlbmF4V0d1SlcxMEdzMmNGT0RMdVNSRDZ3S0VhbzQ1ODM5cDNGN0QwdWlKZkNSajl4WDMwb21RTg?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "ARAB",
+      "clue": "Six Kings Slam opens in Riyadh as tennis stars set sights on title ____ News",
+      "col": 1,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Six Kings Slam opens in Riyadh as tennis stars set sights on title",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMF9TZ1RUZGRfRVNXMzZCZFhzQ0JVLWtXN0s1VF95UXhRQnZPRDNHYTNZa0VTT3JnbC1WT2xvR3RZQWxySTc0V0tkRjJkSDBHVDlvYU5kMXdISWQ1cE1BVW0tcjloLUxpeEtTZFFHdzdDWjQ3X0RQR3JULWIyLVRNMTRKeXRMTmJLMzVuUmdvTG9PMzI4T0pSV1VpQzZnYkY1bXNDamZKOFZTUQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "VARIETY",
+      "clue": "…Backlash, but Protests Continue ____",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajllY2hHZTRCYWxNWm1aWEJRNjZVT0lncGlwSWFVTEs2ZFZJVVhOSVl4eVZJdmdFTWJHRW9yLVZaNVF5WnpoY3Z6NW0zZEluYlpmclZDenUxQ2FEWi1ZLWRjSnR1TnFXaUNtS2JSd01jZWoyNjJabENoVi16aDhJMzlyX2dtSW9vNl9rcHdkTHZDWHdsSWFVWW9Ba24?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "YORK",
+      "clue": "…Gus Atkinson fireworks The New ____ Times",
+      "col": 8,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "The Cricket Briefing: South Africa start building lead after Gus Atkinson fireworks",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXptYXE0aktyOG5PTnNRRE5MWmdER002Zy1EaENKQ2JodmxrRXprVVE5TERjRnptSUl5ZG1aSHQzN1VzNngzcEZQV0FUQ2Z3UFpwZDlxV0ozNzhOZ3BsVTlqZE10ZjNKeFZxZDZ4RTdVN0xJR3lYTDloQkk3NGgwclQ2VTBzTTR0eXJrbkhzTnJ5TTZPWnRpREc0cXlzVThoMjFodkh2Q1M4QQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TIMES",
+      "clue": "…Atkinson fireworks The New York ____",
+      "col": 2,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "The Cricket Briefing: South Africa start building lead after Gus Atkinson fireworks",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXptYXE0aktyOG5PTnNRRE5MWmdER002Zy1EaENKQ2JodmxrRXprVVE5TERjRnptSUl5ZG1aSHQzN1VzNngzcEZQV0FUQ2Z3UFpwZDlxV0ozNzhOZ3BsVTlqZE10ZjNKeFZxZDZ4RTdVN0xJR3lYTDloQkk3NGgwclQ2VTBzTTR0eXJrbkhzTnJ5TTZPWnRpREc0cXlzVThoMjFodkh2Q1M4QQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TEST",
+      "clue": "Sky Sports Cricket Podcast: ____ match in the balance after day two of second ____",
+      "col": 2,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Sky Sports Cricket Podcast: Test match in the balance after day two of second Test",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVndTWldhOU10RGxmVVdIVzFuc3VUa1d1VnV6UHg2bW0xbTJLNVFHWG1Zc3BqNUVzUmtSRkNxb1JLX3hWeXJfa3Jjb0pGOWpwZlE5YmxWc2hHR2g1Q25GSDJaZkdraUswTXlpekJndlBHODBtOEJVNjhkZnBJeTRxWlVKa0xaeGtwWGV0WjBnTUNqY0JPTUw0R0JaWEtiNW5XQmU1VG40TTNEMVVOUW9EX0l4d0VpRmIycW1pYjlpQ3o0QWJuci1YNmF3?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

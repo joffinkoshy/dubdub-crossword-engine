@@ -1,0 +1,206 @@
+{
+  "grid": [
+    "##H######",
+    "WAI#TIMES",
+    "##N#I###O",
+    "##D#B###U",
+    "#BUREAU#T",
+    "N###T###H",
+    "ENGLAND##",
+    "X###N####",
+    "T########"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-28",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "2A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "2A"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "current_affairs_fan",
+      "words_solved": 0
+    }
+  ],
+  "puzzle_id": "loop-2",
+  "words": [
+    {
+      "answer": "HINDU",
+      "clue": "Newspaper featuring Siyad Koker's obituary",
+      "col": 3,
+      "direction": "down",
+      "id": "1D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Veteran Malayalam film producer Siyad Koker dies",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2VNTG95eXJUMEdtcHFTUVJSSWFFZ3gwaFRsSmEzQmpyZzdXZzE4YTBOZWFhMHNYMnRLZ3ZTX18tbllaMkVQRWU3VHEwbl9QUUhhcEZQcE9EeVJYRUE4djl2WmNKUzVHRzlKb3N6T3hpQl9XdkNsMHhBQmlXbFNxdU9uR3lEOUt1dWpQR2Z6dlpZNXdaNFk1cC01X0J0OWtZbG1ObklJVS0weXo5QmZma1BzMjnSAbsBQVVfeXFMTlI5M2JpcHQ1WUhpc2w0RGwyaFJ0UzBMMWtoczJiZFB4N3R1cE1fejJ0WkloUmdvNVF3Y05tcnhWYWlCaWlOR1FxUmdyd1l2QzNobmo5Qk5IZHdQWmNLRXd6TkpEZk5Ka3R1WWZZTGlGQ3NiTzUwbC1vYkxJcmRqaTJKRmNYZzVuWkNqRlFjZ2daX3FPWS1sNEp4TEQ2RllHNi03MHlQQVBQd0tjdFhXNlFZa1hLcGlwSnNwZw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "WAI",
+      "clue": "Founder of the noodle brand in headline",
+      "col": 1,
+      "direction": "across",
+      "id": "2A",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Wai Wai’s Big India Bet: Can Quick Commerce Help Build a Bigger Noodle Business?",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemJMenA1THFVYnRhUW9PN3lhcVZsLXpfa1RrTHoxTUZZa3dwVHcyNzVoUlBxX2JLYzBSMnhuOU9rM29PUXg0bmd6a3M0SkE1NjZNTm5RWFhfa3JPNDNMcFBYWEkwZGtlZkJlc2kyM1NUdnVNcHFZT2Y4YVNZZW42dWhkV2Z6UzVqLWpuaGdxaXZVVHNtRnlwZnBIUTJZc19aRmdXRUVFQVRVWlRQWlpfYlNSR1Y?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "TIMES",
+      "clue": "Union's football All-Stars this year",
+      "col": 5,
+      "direction": "across",
+      "id": "3A",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Meet this year’s Times Union football All-Stars",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mRU9CQlRRMGQxbWpQUmFINjEwVmZEVG9FX3daODBwdDdjeGowQllwUzJjNjNvNDM0YjNCeDdiZWpDQXNuWEJFUXVYcFRKdHlkOU1OUERhOTdXOGNQeVRVV3ZMSjI?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TIBETAN",
+      "clue": "Magazine that called it a flop",
+      "col": 5,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "China-sanitised Bollywood film seen as a flop",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ29DUER1SXJkUHVZYXBwWkF3dElEZVA4THdhdjRUS19JSENQdU45S0dYQzdPMVRyVURLYVJ4UVpEWXI0R2VqQWRDYW5EQXRpZGdzeFg5b0drNE8waTJrQmQxenAtc1pxSlRaYnp5d2NhNWdqMjdCdmh4Z2NDRlY3VUF3?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "SOUTH",
+      "clue": "SCMP's 2024 submarine headline",
+      "col": 9,
+      "direction": "down",
+      "id": "4D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Built locally, powered abroad? The catch in India’s submarine ambition",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZm9IWFAxY2JRLXZrSkNTempPaTJxWnlNbmFzVzhlbVRTWThWeXBnR21VT2F6WXhjZjluc3NiS1QwYU11ZnRUeHRsY0hjbWFXWmRtYy1HWGFnQjQxLXd2UFJ2cjhWRHpxXzZRbzhwM055ajJidEt3SUMxRHFBdFhfRFRVSjd3VW9zWThqUWExLWEzX2g3YzdZUmh5bWFlQWxSUUpZWGYwWXpzaFowd3d6QlZiLTRCcUXSAbcBQVVfeXFMUHlsa0JGZ1BlZWhya09GNTA5SzNCcjBNVm5LdGg4bzdBdGRHcThFcWU5MENuSTBtUVVEcG5TaWRGOTVQN1IyNENMbGw4Rm91SVRmalduQ256alVUUGlsemp4LW9HdWlxemVhWGtqY3RPY05SY1laaUduRzZKbkVxZlF1LUFwM2FsNUN6d1BwSm5ONWhDWnBIZUJWUGpoN0R2Yk5YWElfYWxLY3JVTXB4WmVmSlY1WURN?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "BUREAU",
+      "clue": "Press Information ___, source of story",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Technology turning into a Force Multiplier for Governance, Industry and Economic Growth; India’s scientific capabilities Driving Progress Across Sectors: Dr. Jitendra Singh at Year-End Press Briefing on Achievements of Science Ministries",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhUnpVWDJ1aW5tbXp5SnVnNXk3LXJqTUY5UF9uVWJoS25adGduU25mdHdIWm1EN2cxTDA2czE2T1pMT01lWGF6bXl1RGpFeUxyeFhjUjRnTDRORHRTNWpNOFprSUtxcTVJekYydUpmMVREZElwbUdaYm5n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "NEXT",
+      "clue": "The 2026 Georgia Film Critics Association (GAFCA) Winners ____ Best Picture",
+      "col": 1,
+      "direction": "down",
+      "id": "6D",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "The 2026 Georgia Film Critics Association (GAFCA) Winners",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW4xV01YakRacGk4bFk2SmFDVDBUeWIxbEhYemJzZEtXY3EzYUZmUlhPSC1NbkNiZDVfZDg3bzVVOHpFbURkWV9XcVR4NWdpR2VIelN5V2JLeWJPd1ktU3NpLTNOWnVGODNpU3NIenNjZTNON3EtQXZxSm8zR0dKYW1zWG5WaFJ4OGRfbQ?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "ENGLAND",
+      "clue": "Jack Leach added to Test squad",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-28",
+        "title": "Jack Leach added to England Test squad",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdFpmM3pWN295S1NJY2RyUFZ5TWhjYnlqTl9adEY5cEE3Yy1hLTRFQU9oNGk1YWtkTGNNMFpzR1FvVGZTTEs1djQ1THdXR08wWlhhQjQyT1VIWnZzQU5jbERkTjNnRlJiVl9xaS01dk1pb0lTZlpIb2lOU29YQQ?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

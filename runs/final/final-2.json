@@ -1,0 +1,238 @@
+{
+  "grid": [
+    "########E",
+    "#BUSINESS",
+    "###T####S",
+    "###A#H##E",
+    "#TENNIS#X",
+    "###D#N#T#",
+    "#GUARDIAN",
+    "###R#U#T#",
+    "SAUDI##A#"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-25",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "ESSEX",
+          "word": "1D"
+        },
+        {
+          "guess": "TENNIS",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "2A"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 2
+    },
+    {
+      "attempts": [
+        {
+          "guess": "HINDU",
+          "word": "4D"
+        },
+        {
+          "guess": "GUARDIAN",
+          "word": "7A"
+        },
+        {
+          "guess": "SAUDI",
+          "word": "8A"
+        },
+        {
+          "guess": "ESSEX",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "2A"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "TENNIS",
+          "word": "5A"
+        },
+        {
+          "guess": "TATA",
+          "word": "6D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "BUSINESS",
+          "word": "2A"
+        },
+        {
+          "guess": "STANDARD",
+          "word": "3D"
+        },
+        {
+          "guess": "TATA",
+          "word": "6D"
+        },
+        {
+          "guess": "ESSEX",
+          "word": "1D"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        },
+        {
+          "guess": "TENNIS",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "SAUDI",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 6
+    }
+  ],
+  "puzzle_id": "final-2",
+  "words": [
+    {
+      "answer": "ESSEX",
+      "clue": "Merry Christmas from ____ Cricket",
+      "col": 9,
+      "direction": "down",
+      "id": "1D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "Merry Christmas from Essex Cricket",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnNHRnUVFYYWZDQko4bTkxNVRsY0luSlhNcDgwOEtDT2dfVE1Pb1UzZ05LOEJ4SGRJU1Bkc2pLUWVFWl9rWXhfN2IzY2VETG5QRU5ITEM3T3VaalR5Y0YyZXRIUTZWVFVrdks1aF9WLThwa3hmd1htQ2kwYTk3MnM?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "BUSINESS",
+      "clue": "The case against listing of Tata Sons in the interest of India's future ____ Standard",
+      "col": 2,
+      "direction": "across",
+      "id": "2A",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "The case against listing of Tata Sons in the interest of India's future",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd0hadFR1T3J4a1dBXzQ0Q2ZKQzNIVUFTcW9MaERnVUxNMFFtTllMSDUwbHVtN1RGZmk0RFVvMHpZWTU3dXhYTlFyTmFNYkhTNG5BbndtRDdCS1hDYWxETFJNTzY2bXMyak13Q1VNU1RxRkdFamN4blB3ZnhZZVZ6eUFzTlQxODEtQkNLZU13UDZRRm12OWtLV2o0MlJBSWpZSnZYaGVCU3ZneHBkZzVjLVI5cmk5c2xPV3FmUTFPd0Z6RDhvUFNSNDE5aEhydnJPdUZMSnFaMDPSAd4BQVVfeXFMUGdxc1VsakxLOUlTTHlMQ1ZNamllNlZSS21sd3ZSWFpON0lrUWlqRHFRbk00N2NfWVVPM3ZkTUdpclJMQW4xSnY1UFBZNjNpN0dEMFJpS1ZEMXRPT0JURWlhT3E5aVVoLV9FR0JZQ0ZMRk1TUW9iTnNJMXN6cWF1M3BjWUYwNkI0YWl4X0JCN2d2NWtVSlgtTmR4Y0ZhVGtFa09fbmFPckZCdDZjVnhRcGJOUW9nUEpHSnF6cmlSUEpqZkFqTUJqTjhiRmVhaU1jaXJzc2xLNUxLN3Q2WTBR?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "STANDARD",
+      "clue": "The case against listing of Tata Sons in the interest of India's future Business ____",
+      "col": 4,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "The case against listing of Tata Sons in the interest of India's future",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd0hadFR1T3J4a1dBXzQ0Q2ZKQzNIVUFTcW9MaERnVUxNMFFtTllMSDUwbHVtN1RGZmk0RFVvMHpZWTU3dXhYTlFyTmFNYkhTNG5BbndtRDdCS1hDYWxETFJNTzY2bXMyak13Q1VNU1RxRkdFamN4blB3ZnhZZVZ6eUFzTlQxODEtQkNLZU13UDZRRm12OWtLV2o0MlJBSWpZSnZYaGVCU3ZneHBkZzVjLVI5cmk5c2xPV3FmUTFPd0Z6RDhvUFNSNDE5aEhydnJPdUZMSnFaMDPSAd4BQVVfeXFMUGdxc1VsakxLOUlTTHlMQ1ZNamllNlZSS21sd3ZSWFpON0lrUWlqRHFRbk00N2NfWVVPM3ZkTUdpclJMQW4xSnY1UFBZNjNpN0dEMFJpS1ZEMXRPT0JURWlhT3E5aVVoLV9FR0JZQ0ZMRk1TUW9iTnNJMXN6cWF1M3BjWUYwNkI0YWl4X0JCN2d2NWtVSlgtTmR4Y0ZhVGtFa09fbmFPckZCdDZjVnhRcGJOUW9nUEpHSnF6cmlSUEpqZkFqTUJqTjhiRmVhaU1jaXJzc2xLNUxLN3Q2WTBR?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "The changing tune of music education The ____",
+      "col": 6,
+      "direction": "down",
+      "id": "4D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "The changing tune of music education",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXBraVZWWHBMTXRQMHlMR0Q3ZU9LRlRhQTgyTjJfYjViRFJ0RGEzYjlPTHJ0OFRFZVE2RU82SGZkSGxmcEtNRjloeWVqdzNwYXV2T2FGQWUxdTJMVWdDU1duN2VXQTRSdE5WWlV4dHVIb1FyYmZyc1dLelpHbWlGMl9xQ01NOFlvN0hQQ21vNlZ1N21YaEHSAZwBQVVfeXFMTXhVMnFaVWktTXBybEQ2ejNpVFRGazdkVnR4RHJjQzhySkJrbGgxb0kwelFHWW1HY2syUV93bzJXNnVRVG9ubHprQ2d2VHRoeXpHTFBfcXcwMUlnYmkzRFp1MFM4Zm9hWDh0eVotMnRycDNCenZ1bzlxd3ZJYkJqMVBVbC1hc0ZQZE5QbUhVTFN2cFptM2I5WnRYdXhW?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "TENNIS",
+      "clue": "Is the ____ Offseason Too Short? Inside the Growing Demands of Professional ____",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "Is the Tennis Offseason Too Short? Inside the Growing Demands of Professional Tennis",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekd5MFpOVEpMRWpBTHZaekM5bjVoc2ZUS0N3QzNZRTBkS0xBSEpJd1RJX2owUC05T1VFS2pfQ2RjbjVRNWRnWlJ2Z0s0ZUlsZ0tXNTRtUnRoZ3JnbnpZMS1uWnVxYVVVelpETVlKTDRQYmhWbzQydFd2OGY2Z2N6TF9Vb182eU9VcHFveFVHQ1h2UUU?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TATA",
+      "clue": "The case against listing of ____ Sons in the interest of India's future",
+      "col": 8,
+      "direction": "down",
+      "id": "6D",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "The case against listing of Tata Sons in the interest of India's future",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd0hadFR1T3J4a1dBXzQ0Q2ZKQzNIVUFTcW9MaERnVUxNMFFtTllMSDUwbHVtN1RGZmk0RFVvMHpZWTU3dXhYTlFyTmFNYkhTNG5BbndtRDdCS1hDYWxETFJNTzY2bXMyak13Q1VNU1RxRkdFamN4blB3ZnhZZVZ6eUFzTlQxODEtQkNLZU13UDZRRm12OWtLV2o0MlJBSWpZSnZYaGVCU3ZneHBkZzVjLVI5cmk5c2xPV3FmUTFPd0Z6RDhvUFNSNDE5aEhydnJPdUZMSnFaMDPSAd4BQVVfeXFMUGdxc1VsakxLOUlTTHlMQ1ZNamllNlZSS21sd3ZSWFpON0lrUWlqRHFRbk00N2NfWVVPM3ZkTUdpclJMQW4xSnY1UFBZNjNpN0dEMFJpS1ZEMXRPT0JURWlhT3E5aVVoLV9FR0JZQ0ZMRk1TUW9iTnNJMXN6cWF1M3BjWUYwNkI0YWl4X0JCN2d2NWtVSlgtTmR4Y0ZhVGtFa09fbmFPckZCdDZjVnhRcGJOUW9nUEpHSnF6cmlSUEpqZkFqTUJqTjhiRmVhaU1jaXJzc2xLNUxLN3Q2WTBR?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "GUARDIAN",
+      "clue": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens The ____",
+      "col": 2,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWMtcVpGTEV3UkREdGpYX1JGQ09sUF9JNUUxQk9xcTBEOEdBN014ellmRjdaVWxzZy1XMEdGOHM0UTBnbWFuaUpmeC1NU251bDFfUGQtellydVdLcGQ3ZVNmMDRlV1pncjU3cmdkbGxsWTdSX3V6eE9Cc3dtRllDX2JCeGFSenZhQ0ZRT1BpTjAwN1NiRkVr?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "SAUDI",
+      "clue": "Pop music is booming in ____ Arabia — but is it supporting the '____ regime'?",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-25",
+        "title": "Pop music is booming in Saudi Arabia — but is it supporting the 'Saudi regime'?",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjBhWnUtQTNEWldPZEdGNGpid3JoNkd2R2toZnR6dEpPcnlDc1BmbWd0dDdTNFhreFdLSzhrNWxmYWc1WUlkMmNLemQwM1ZVTXg5ZUMxRWFUamhvWVVib0tEd0RBQW1NZVZuc3hVY1JNU1Zwd0RFOW1jaGFiSU1GcXBURjRNOGdxU1Q0NTNzQdIBjwFBVV95cUxQVlIzcnBoY0tSdEI5RERDZXlhQld4Y1RnZUJjUTdMcUdSMmFvVG1tUGtzLUFwNElhaG85TTNSUFVYNUpBcm9HTDBlSkNzd0hWTGJablE0S1NHSUdaM2hNc2F5Zmc1T0g5UkpwaEFsN3VycWdMUDVjeFdUWkgtQlk5ZGxpSkVnODZkX0MzaElBMA?oc=5"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

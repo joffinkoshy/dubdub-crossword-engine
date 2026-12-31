@@ -1,0 +1,206 @@
+{
+  "grid": [
+    "#MAGAZINE",
+    "###U#####",
+    "##JAZEERA",
+    "#H#R#####",
+    "#INDIAN#T",
+    "#N#I#R##E",
+    "#D#A#A##S",
+    "#U#N#BEST",
+    "#########"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-27",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "7D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "",
+          "word": "4D"
+        }
+      ],
+      "gave_up": true,
+      "persona": "current_affairs_fan",
+      "words_solved": 0
+    }
+  ],
+  "puzzle_id": "loop-1",
+  "words": [
+    {
+      "answer": "MAGAZINE",
+      "clue": "Frontline 2026",
+      "col": 2,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Best of 2026: What India’s Readers Found in Their Books",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3RwSF9ENWQweXZrOVRrYmlyOTRiaXdJQTBteGtCR1pMaTVidVZlWHQ4Yi1sTWFVN09JRXFYTXNFT3I3VWl4dE41SEl5QWlzbE85dVRQMEowOGtOS3ExTmlwUDRhaVVyaFZjWGtES250R2l2MG9aVTJWZkl4U0J6TXlUT0FHY3J6N2F6RmRsYjF5VU1oZ2RKbGhvVjRnTlFxdXVUd3BkTDFtQdIBsAFBVV95cUxORmpjd1MxbGMwTFliVV9rRVJMSVlZQzVKaHY5aHZNbDI2YkMwTWZ5UUQ5ZXY5cV9yZVpkdUEwWm5vN0w2WTdWMmZETGljb3ZUQmVvbWtOV2ZLOHhtMFRTc2FqM0c0WWE1LTc5RTlQWHQtclF2eFBmY0VlbmF4V0d1SlcxMEdzMmNGT0RMdVNSRDZ3S0VhbzQ1ODM5cDNGN0QwdWlKZkNSajl4WDMwb21RTg?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "GUARDIAN",
+      "clue": "UK newspaper that covered the Bollywood cut",
+      "col": 4,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYklSZ2p2SjNDUkxYUzJlcTYzZ2FBU3g1Z083bHV3bk5pTGU1VExtSm5hV2p2dzBVdllITXlMOUxmVWtHYk05QkxaaWw2aDQ3ck5hM09NV0I4OFpMLWpEczktdDdjaDhkNmszSFpOT3pJTEE5SS1TcUpUb2t2Rm9pcU9UbC1qcXZZSHl0WUsyU3BnekRnWl9KdllHSXBRblo2NDF6WGsyUUNsOG1naHpWajJR?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "JAZEERA",
+      "clue": "Network that covered Kohli's privacy rant",
+      "col": 3,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHZNWjdIVHkxN1VJYVI2T3NlVW5WTlA4Vk1ob3hDQU8tclJsaDRTMFVfZnlnT2NsekFHSXQyMkd4OFZlUURlbmRXbjhFejk4MVV3QUdBd0dlQ2VCZlkxVXZzZXdLbW9ZLXdLS25TZ1dfc0VrajVZXzFZQmVRM2ZLcGVrTnN2MEktTGpKTFNRMGM5M2lKdll5STZwTjNsb1hvSThZMTkxTGQtc2Z3UDNTdG9GR3jSAboBQVVfeXFMTldVZllvc05GeXltVDAybHBnNWtFUW5qTjFTV2UzS2J4NllwVTBGMHdGbzJwMm5QT2w3V0RnckZoSUkyenJQYlhSV2NOSjh6ODVQUnA3cGVBYXI4TkhHSnFldktjZVpUaW5scHVIS0FFMnZNcHBSN2R5azFwS2ZkajNXU3lwcHplZFJzc0FKOWxxSDduQzRLemtVRGdGUlVNTWo5RVJNV3ZtUTNNWkFxN1IwSE1ick5JVHVR?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "Group that forced Bollywood scene removal, 2024",
+      "col": 2,
+      "direction": "down",
+      "id": "4D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYklSZ2p2SjNDUkxYUzJlcTYzZ2FBU3g1Z083bHV3bk5pTGU1VExtSm5hV2p2dzBVdllITXlMOUxmVWtHYk05QkxaaWw2aDQ3ck5hM09NV0I4OFpMLWpEczktdDdjaDhkNmszSFpOT3pJTEE5SS1TcUpUb2t2Rm9pcU9UbC1qcXZZSHl0WUsyU3BnekRnWl9KdllHSXBRblo2NDF6WGsyUUNsOG1naHpWajJR?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "INDIAN",
+      "clue": "1998 nuclear test nation",
+      "col": 2,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Inside Track: Indian politics landmark moments",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSG5iSW0yekZIWk1oejVlYnFIc0RYSzJjbVJJSE9nSFlyeTc0TmpJUEdTc21leGpaSE02ckpUbURIOXhLWkxyT29PcVZYdDFXaTRQZVN4WmZQbGRYM0ZSSVdXRXdjcHlHWWtvN3JDeUJ6aDg3ZlUwbG5panByS2JDZE9vemQ2M2ZsRHpUYTZwYWVRaEQ4dVE3cmYzYTFLMF9wdWowRWowc3rSAa8BQVVfeXFMTmZhTm9nRHZaXzluNlh2dU5Sd0I4YzhhaURuUHhER2hfcGZ1b25NT1UwaWNranJHMy1teUZMelhWZmFQQ05MR0ZrY0lzYlBsZ1BtRk5EVUV1UzYtQWVRV1B0YXdWNVRBc3pnWEtlbkU2RkpUaFViWGdtT0tXUTVOajlYMkVLcGhsUGhaZ1JhTXItTThnQkpYTUNRN3ViOHpUdkNhV1BpYXA4V0I2bXBlNA?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "ARAB",
+      "clue": "Six Kings Slam's host nation people",
+      "col": 6,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Six Kings Slam opens in Riyadh as tennis stars set sights on title",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMF9TZ1RUZGRfRVNXMzZCZFhzQ0JVLWtXN0s1VF95UXhRQnZPRDNHYTNZa0VTT3JnbC1WT2xvR3RZQWxySTc0V0tkRjJkSDBHVDlvYU5kMXdISWQ1cE1BVW0tcjloLUxpeEtTZFFHdzdDWjQ3X0RQR3JULWIyLVRNMTRKeXRMTmJLMzVuUmdvTG9PMzI4T0pSV1VpQzZnYkY1bXNDamZKOFZTUQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TEST",
+      "clue": "Second match on Sky Sports podcast",
+      "col": 9,
+      "direction": "down",
+      "id": "7D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Sky Sports Cricket Podcast: Test match in the balance after day two of second Test",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVndTWldhOU10RGxmVVdIVzFuc3VUa1d1VnV6UHg2bW0xbTJLNVFHWG1Zc3BqNUVzUmtSRkNxb1JLX3hWeXJfa3Jjb0pGOWpwZlE5YmxWc2hHR2g1Q25GSDJaZkdraUswTXlpekJndlBHODBtOEJVNjhkZnBJeTRxWlVKa0xaeGtwWGV0WjBnTUNqY0JPTUw0R0JaWEtiNW5XQmU1VG40TTNEMVVOUW9EX0l4d0VpRmIycW1pYjlpQ3o0QWJuci1YNmF3?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "BEST",
+      "clue": "2026 India’s readers’ top pick",
+      "col": 6,
+      "direction": "across",
+      "id": "8A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-27",
+        "title": "Best of 2026: What India’s Readers Found in Their Books",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3RwSF9ENWQweXZrOVRrYmlyOTRiaXdJQTBteGtCR1pMaTVidVZlWHQ4Yi1sTWFVN09JRXFYTXNFT3I3VWl4dE41SEl5QWlzbE85dVRQMEowOGtOS3ExTmlwUDRhaVVyaFZjWGtES250R2l2MG9aVTJWZkl4U0J6TXlUT0FHY3J6N2F6RmRsYjF5VU1oZ2RKbGhvVjRnTlFxdXVUd3BkTDFtQdIBsAFBVV95cUxORmpjd1MxbGMwTFliVV9rRVJMSVlZQzVKaHY5aHZNbDI2YkMwTWZ5UUQ5ZXY5cV9yZVpkdUEwWm5vN0w2WTdWMmZETGljb3ZUQmVvbWtOV2ZLOHhtMFRTc2FqM0c0WWE1LTc5RTlQWHQtclF2eFBmY0VlbmF4V0d1SlcxMEdzMmNGT0RMdVNSRDZ3S0VhbzQ1ODM5cDNGN0QwdWlKZkNSajl4WDMwb21RTg?oc=5"
+      },
+      "topic": "current_affairs"
+    }
+  ]
+}

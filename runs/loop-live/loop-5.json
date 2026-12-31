@@ -1,0 +1,214 @@
+{
+  "grid": [
+    "LOCAL####",
+    "#F###B###",
+    "#F#GLOBAL",
+    "#I###O#U#",
+    "#CRICKET#",
+    "#E#N###O#",
+    "###D###C#",
+    "REVIEW#A#",
+    "###A###R#"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-31",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "7D"
+        },
+        {
+          "guess": "",
+          "word": "1A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "sports_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        }
+      ],
+      "gave_up": true,
+      "persona": "entertainment_fan",
+      "words_solved": 0
+    },
+    {
+      "attempts": [
+        {
+          "guess": "SEAFARER",
+          "word": "4A"
+        },
+        {
+          "guess": "AUTOCAR",
+          "word": "5D"
+        },
+        {
+          "guess": "REVIEW",
+          "word": "8A"
+        },
+        {
+          "guess": "KING",
+          "word": "1A"
+        },
+        {
+          "guess": "OFFICE",
+          "word": "2D"
+        },
+        {
+          "guess": "MCA",
+          "word": "3D"
+        },
+        {
+          "guess": "IPL",
+          "word": "6A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "7D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 4
+    }
+  ],
+  "puzzle_id": "loop-5",
+  "words": [
+    {
+      "answer": "LOCAL",
+      "clue": "Jiving January: Indie Music of the Month ____ Samosa",
+      "col": 1,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Jiving January: Indie Music of the Month",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnJMVEduNTVQSDlmRFRsX0ZEUF9YQWF1MDdpTGVaTzBTX1JyV1VTOUFfSFdhc0NlWVhpRF9EeDMzWmJjQk1nbi14cHUtZDBIQTJpOUJBd0RSOC0xaVZGQmJhbVhmOUl2bC1RdHVpV3drS3dGbmN0RDFEQ1cwc0NEYTBZWFlYbll0eGhWT09yaFZtbVXSAZMBQVVfeXFMTUJyTFRHbjU1UEg5ZkRUbF9GRFBfWEFhdTA3aUxlWk8wU19ScldVUzlBX0hXYXNDZVlYaURfRHgzM1piY0JNZ24teHB1LWQwSEEyaTlCQXdEUjgtMWlWRkJiYW1YZjlJdmwtUXR1aVd3a0t3Rm5jdEQxRENXMHNDRGEwWVhZWG5ZdHhoVk9PcmhWbW1V?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "OFFICE",
+      "clue": "Box ___ where SRK's film hits 400 crore",
+      "col": 2,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "King Box Office Day 7: Shah Rukh Khan's Film Slows Down At Domestic Box Office, Crosses Rs 400 Crore Worldw",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVU0WHk0aWdELVg0QUlrQmgtUU1FUmhaN1hRMlh4ME9zZlBtRGNKWmpIZDlaRkl4MUoxWnlMTkwxXzZCVUNMZGlya3N1eTVYbldfUk1KOWl1RUwwS25kZVNKUVVUVXBqa3pPemRIRllvOTNCMVY3bGZXa3JyX0lLdnljQl9sOXBvNEg1bFNBaDNRVzFtSHlNNDh4cjR0WENPRVpfbk5IVHFEVTlmQk1jcVR5SnoxN1V0VU0zbk1EMldUY25FeUtHTWFBRUNxUlFnaDVWcFI5eG9XR0txSGJLbUtQdjVLdHdNZzJvVXJRSTYwVXfSAfgBQVVfeXFMTUQ5cWVmSUVDQWdteWYtZDVvQ1pjbi1lMEJVQnpDNGFXZDl5NWdINjN1c3RzeHBVb3F0MzRPTTR5OFA5NThEd21rQWdIOWp2WEQwRU1Fa2lKeGkxREVlNFRzb1NZLUhsQ2xCZjFBUlctZFUtN3lfeGFnTmhramNuajh1eDJWMGhhZEZmdE5wOU82QzgtbVhpSU9WUFRpV2FSVjVpUy1nejRwcW9idUlqNjFCWW1fb19DcVMyRDF4VXhYVmVHZmVGRzZnUWtoZG1IeURWQVFJUlJZaGFnajdjMXFuOFU2ODJUZGQxMHhleEl4Zy1mekxKbXA?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "BOOK",
+      "clue": "India's record‑keeping body",
+      "col": 6,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Maximum songs identified from music played on the mobile phone by a toddler",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjdGcWdDMlRQMVM4M05qYU0tekRHN3E2blpPZWszajN5bmtPby1SSTZnTWNhcEktM3RRdDE5OHRNSWxVM2JTUDctRm0zZjNZNkxPTUVSQm5hd0lZTlZSSXRubExzLU5TMWdKTlBVVEFqTXRvdGtDa1dWMnRfblVHdk5CaE1ETmhxd2M1LWZfMjgzQ0hPb1ZySWRodS1GOVpwVTRzeWFTOA?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "GLOBAL",
+      "clue": "India’s UN agenda, 2026",
+      "col": 4,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "India highlights seafarer safety, Global South concerns at UN in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3pXeU4zMHRwMEZFQktBSUFVN1RRVmNYaldmNVgtVlNMR3VzYk5CWGlwU0VsNG5WNThPbDVESGhoakM2Wk4zb0drd0xGRzh1cEJqTmFDY0hYcHBNNUFlTGotOWpLN3g5SURDbjRuM3VMTzFpYTI0d2xGZnl0Q2I1ZThqT1VuSkFoTEtzamhJUnlHZmZaZGthVnpsZVNpb2QwdHZ3ckp5MXAwNERiOWR1a1NEdUNZOHZyWnhzTE9PNTIxVWp5dm02REtn0gHQAUFVX3lxTFAwM3lraVViRU13RkYwUUoyRER4NGNzNEhOcDZsSnZLRkhXTzNDXzd5VGJscGE5Z0RoY09IaFVVTG9NOXlUOWVJWnFKTml1cnVEVlpSd0xpdnBjVEsxYnZqUVQyaHZOcHhralFpTzl2cjFIbU40YnJZZnozZThZbTRIMzJfVWJDbVF5TTFVVUFwZkY2RS16bGtlUkF4Ylp5bUJYR0Z5LXNKZ3d5emhwQ3hSMWNDV0ptcXYxVnJzak1vMkVLRmt4RlU3M3d6Qmh5WVo?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "AUTOCAR",
+      "clue": "…Eyes Global Technology Leadership ____ Professional",
+      "col": 8,
+      "direction": "down",
+      "id": "5D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "India's Auto Component Industry Moves Up the Value Chain, Eyes Global Technology Leadership",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPal9yaWJMU1pmZDJlQXVzbFNxeHItckhwYUtfZU9KUmExVGxBZGtObjF3SFBLdlBqakJfS3Q4T1NVWGxHTmJlRnhhTFhUSXRNUi1sQ05jUDA1ZlNuWHBXaFBjQ09BMjk4bVdFbzJqcGx0cjhfam9yM2EzZnNveDVPR1ZpWXlyUkI1Z0U4cWRGNmNVZWUzaWpic04yczZKTm9BZE5fdG1SbU43WC04blFsMGlnUnhyQmkxQU1NQXJNMnp3X1k4SWVqR1p4TdIB0wFBVV95cUxNY0JZdVBjanJJTWc2ai11aXNKWktwTXd2dV9uTlY0NzVtR0RtaTRaLTZMSVJYdldNdzJ4ZU92eWNuemJaUng0RU5RM0VPZ05KWE5aQURVTzRreXV4Qy1lNktIM2NaNUlNUHBlWC1GVkVrLUdLTjd3dkt6WUMtcjZIa0hrRGVXb0ZidFhMWFFBRjRxSlRoNkZyYU1vajJXcDRoWWZoUW9aQjJtY1JlS3p3MlZEVjBkZHRGOTd2WTRPNEtGSkt6dVlrVDBkcTFFeVJfZXlv?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "CRICKET",
+      "clue": "2023 BCCI‑Apple media pact",
+      "col": 2,
+      "direction": "across",
+      "id": "6A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Wisden Cricket Business Report: The contracts that turned cricket upside down",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVZoQlVTNERuY3FfTFVseVNBNWtpYjhacTNuanU3azNqbTZjcXRDN3ZLd2tZaVZlWGU2bFFsMC1RSXJZRmxJWkMwTHU1YnFmTEw5R0lQNDNlSUJWdV83MFhvQnNkMFJ3Q3g2eS03R1lfdGJDUG52WW9vbXFzVmpZSm9IR3dVTDd4TUh6WUl3SEowc3Vza2tyYWVhTm9Hd2NXSGNlag?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "Zimbabwe's ODI series opponent",
+      "col": 4,
+      "direction": "down",
+      "id": "7D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Zimbabwe cricket team arrives for ODI series against India",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1E3NnVMakdzYTBDQXlZS09peEJZOFRiRFJtaExYdmVuUm4tdndhQzlpTnFLOHh5RTVzbjVHVXRUWGc5TlhKRW5WTXJOVFBmZEtBRVVJWDJRN0pTb0RJeTNoUVA1djYySkQ3N1hZRGJBc1VNdkk1TEFHSFp0dlB2ZTh1NURKMWY2b2FxTnIzREdLLVE?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "REVIEW",
+      "clue": "2026 in ____",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "2026 in Review",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSkxoMWUyTGJwQjkwZklyQ0JpOFVqZ2sweWxqX29CRHpMY3dIOHEzb0k0WmtfcFA1aXN6WmtkOG9QQkdZSXY4Wngyemx2MXBfNXROOEJrc2pFRVpoYUFUUzBoZzJZZVB6X0JEUl9SYmFCaUYxNFJjS05mR3NEUHJRa3Z3LUllWl9Ta2MxSFgzajJ2d0thcW9CbllCRHd2ZWpLNzFkOExSaU43SEQtYkRtc3dpbVBrcFd1TEtUcFFqZHYyZmlBY2JtQmdaS1BjSFZGZFZWNnY4NHRCc3ZYQUZhdnk1TlFha0k?oc=5"
+      },
+      "topic": "current_affairs"
+    }
+  ]
+}

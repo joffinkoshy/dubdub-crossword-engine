@@ -1,0 +1,250 @@
+{
+  "grid": [
+    "###MADRAS",
+    "########T",
+    "##C#INDIA",
+    "##O###E#N",
+    "##MUSIC#D",
+    "#L####C#A",
+    "JAZEERA#R",
+    "#K####N#D",
+    "#H#######"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-30",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "COM",
+          "word": "3D"
+        },
+        {
+          "guess": "JAZEERA",
+          "word": "8A"
+        },
+        {
+          "guess": "MADRAS",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "INDIA",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "6A"
+        },
+        {
+          "guess": "LAKH",
+          "word": "7D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "INDIA",
+          "word": "4A"
+        },
+        {
+          "guess": "DECCAN",
+          "word": "5D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "6A"
+        },
+        {
+          "guess": "MADRAS",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "LAKH",
+          "word": "7D"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "MADRAS",
+          "word": "1A"
+        },
+        {
+          "guess": "STANDARD",
+          "word": "2D"
+        },
+        {
+          "guess": "LAKH",
+          "word": "7D"
+        },
+        {
+          "guess": "",
+          "word": "3D"
+        },
+        {
+          "guess": "INDIA",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 5
+    }
+  ],
+  "puzzle_id": "loop-4",
+  "words": [
+    {
+      "answer": "MADRAS",
+      "clue": "IIT ____ advances indigenous diamond technology for quantum sensing and Diamontronics",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "IIT Madras advances indigenous diamond technology for quantum sensing and Diamontronics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSExtUm9Cak1iWjN0eUlqNWZDdm5Kc1pqcVFlSFlCVndaMnRmRkhJLW1BVktTWUV3VWcwZ2tRajd5V0wxcHUzb3NzMzA2ejZhZWdRTTh2MzNtNVp1Q0JXSFhEdHFaODBwZTdScmZXS3Y5SlVkajJlRjM4bTlIeUYtZ2hUR1NPYXZCSFcwNFBtS1NxSjlwU0pPdGlYNXVkdlhTUjJBems4TjEycTk2bWhEb0d3V2tVUkZlaTNIYw?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "STANDARD",
+      "clue": "India's macroeconomic outlook balances growth hopes with fresh risks Business ____",
+      "col": 9,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "India's macroeconomic outlook balances growth hopes with fresh risks",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbGFwWVhQc3dHdDRjZlp4aldsNHZVdjRFTlRZUG1fTUR2dWJnN3dVMUJuZnp4ZF9iQ25hQV9nVktUU1RNWnp3cng0ei1LenEwR1djTGpyc05lR29KRFREZXE5SmdGMUNLY0REZjhxcGdfVzNRQ3hyaDdQRndwazgwT3BWUXNNb3NTeW5WTFBsRjl6bjlZalVmb0RwYS1QRmRHTm12NXQ5SkxIMGZOU1h0MGVrYVBIU3dsa20yb08xRjdKc0lkS2Y5SEhnUDhDM1ZMVWtfbNIB2gFBVV95cUxNdm1zazRKOXU0ZmZTX1VQYjJLTDdpcFhRREZDNkNCSGFJOUlvbTVIUERSZ0FYRlJwZlZQS2h6aGNyVEJhUHB1eVBlbno4QjRjVTh4OEFxNEc2NlB6Z0ZaNWhNZ1RiLUJlSFc3VmlfRm80bXFqNzlMSHVDUFFpNkRSaGh5M25PMXVJS1ZXTnZnWFVhWFltUzI2SWtSeUdEc01PdTEyWTdkbGVGZ1lVTnA5c093UXlGYXVIVncwaloxVElSN2xWdE5LOFJsZjJiekFMR3d5UGFMZ3cwZw?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "COM",
+      "clue": "Aussies search for answers as impenetrable Kiwis ride the tide cricket.____.au",
+      "col": 3,
+      "direction": "down",
+      "id": "3D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Aussies search for answers as impenetrable Kiwis ride the tide",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYlhrd0dxZ0FuNWVCcG1LVUVVOFRFbk5Rc19yUjJhalJRclhKMl8zeE5Wd2piMFlpVl9pN0U4Zl9GOFB4RW5FUjhnV1hMWFZrZEdScnZ3N1RVUkpldks2dzVOSnMtYUtTc0VETTZ5dmxHRGc5aHhhNmNfSjREMEU4dUx1UlV5N281a0hJRW9uQk1fbE9rZ1huMVl5RExGdzlCVGlhVW1ZR192aXQzdkp3WjRsbnp6bnBZNlNPTlFwT1lEdERGRGZwb1hjVGtWdFpqMjFmX2dLV3hvMWpvU0JBT0xScnpxUmdJSDBmZWM2VTZKdlgwVE9kdw?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "…New York And Spotify Bring ____'s Music Scene To The Stage ELLE ____",
+      "col": 5,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FjMTZ4MHd4Wk5ia2NNWWVxeE1BdEZCODZmdFZNU1RWNlF5WXdjcE5xY1VUcUxDY0VDYUVRNEdzamFadUJtWWpjbmhFb29RNnFUeVlsTXg5LUJERzhIbVFqeDIwbzMzNkhqLUpZUWJRUllvVEZ3RVQwV2lPdFN5VGttbkxhSWNTNDFnVGl4TGVxV2lYT0VkLWVXTVVqOFlTQ2JTRU82X2ZBbVZnejZzVDR0cE92WmJ6RlExUFNLTVM0VEh1Z3c?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "DECCAN",
+      "clue": "…from January 28 to February 5 ____ Herald",
+      "col": 7,
+      "direction": "down",
+      "id": "5D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "The 18th Bengaluru International Film Festival to be held from January 28 to February 5",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNXy1zY1dpR0F3SXlSSFlNenctSTVBNkcxRTFTcVlDY01KM2NqX194VElDMDctZ2RWX1I3TzBRRnk1Q3pqZDE0bjFkMmxGcXhYdW1FVHpfeVBLNVNHNWF6MWVKOWpUeWVvYzF2NW5ScXdodEpPZktVNjRsNTNPMl9UV3pvNnJVOTBfeWY1dnhXajJocnRTSWZtMkhhUXNTLVBQWGU0MjRQLTNJMWpCZnZvMnJwOHNxRmg5d1F5d0pDeWFKdnJha2tMV0NLUG9NbDdUdG14MldFOUhXZU5kT2t1ZlQ1bHc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "When ____ Meets Beauty: Maybelline New York And Spotify…",
+      "col": 3,
+      "direction": "across",
+      "id": "6A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FjMTZ4MHd4Wk5ia2NNWWVxeE1BdEZCODZmdFZNU1RWNlF5WXdjcE5xY1VUcUxDY0VDYUVRNEdzamFadUJtWWpjbmhFb29RNnFUeVlsTXg5LUJERzhIbVFqeDIwbzMzNkhqLUpZUWJRUllvVEZ3RVQwV2lPdFN5VGttbkxhSWNTNDFnVGl4TGVxV2lYT0VkLWVXTVVqOFlTQ2JTRU82X2ZBbVZnejZzVDR0cE92WmJ6RlExUFNLTVM0VEh1Z3c?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "LAKH",
+      "clue": "…Through BIRAC, as a part of ₹1 ____ Crore RDI Fund to Boost Industry Participation in…",
+      "col": 2,
+      "direction": "down",
+      "id": "7D",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRjVqWUsyNTlWUzVrX2tBS0RrU2VBTkI3SVAybjlkN3FFRkpJUVhGVmR0LUlzUmF0STNZTE1rSTI0eTNHeUdzbU92ZzBhazNKVlVzRzBFVDRYQ0dEV2ZVR2IwMXNVcG5Mcnd6YU1MS2xHczg4ZXJQdS1n?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "JAZEERA",
+      "clue": "Andreeva wins in South Korea as tennis stars balance burnout and big money Al ____",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-30",
+        "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSTk4a2JBaFNLNzN2TTdwOXhjUHd1Yk1SVEdMQ3VKZXBNZHFPNWJxQVRDSzg5Wjk5amM0WXR4TDhCWmFGVnI0MGU0QndOaTdrcmxhNXhfNEIwYjVBQ1BWNkFxUkZLQzdfcmd6N2lOVk9vamNyc1dUZjItbUxhWmhJS2YtOWlJR05qOTN1eTQzWk1hV3Z0bk5fSHFENHpDaVlUVWNpYUtLa0VGalBEUlJCVWV2VmJrNXVxemfSAb8BQVVfeXFMTkdGeEZ1b3Y4a0tTT0xTc0hyei15ZWplcXZNNUpYbkdtRlM2ZnhnR041aUlvb295dXVTX2lUZnVzQkRZTFVBTnMyTHZ6ZmNhNGF2bGp5S0l2eGNFX2EyNHp4RnZOZm1ReTZrU0xLTmVxVVY5aF9SWmZGbl9yaFZDZ0xxN25PS2dEQTRuZ2VBakI4REZoQkpET2owVWVrUDE0cC1BOGxrV2xKYzRWWWdMV1RLNk5SNkdSXzlFOVMyeVU?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

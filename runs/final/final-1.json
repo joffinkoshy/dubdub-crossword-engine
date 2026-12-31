@@ -1,0 +1,250 @@
+{
+  "grid": [
+    "###SPORTS",
+    "####R####",
+    "#JAZEERA#",
+    "####S###K",
+    "##MUSIC#H",
+    "#####N##A",
+    "#GUARDIAN",
+    "#####I###",
+    "##JAPAN##"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-24",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "SPORTS",
+          "word": "1A"
+        },
+        {
+          "guess": "JAZEERA",
+          "word": "3A"
+        },
+        {
+          "guess": "GUARDIAN",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "KHAN",
+          "word": "4D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "6D"
+        },
+        {
+          "guess": "JAPAN",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 7
+    },
+    {
+      "attempts": [
+        {
+          "guess": "KHAN",
+          "word": "4D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "SPORTS",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "JAPAN",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "PRESS",
+          "word": "2D"
+        },
+        {
+          "guess": "INDIA",
+          "word": "6D"
+        },
+        {
+          "guess": "JAPAN",
+          "word": "8A"
+        },
+        {
+          "guess": "SPORTS",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "3A"
+        },
+        {
+          "guess": "KHAN",
+          "word": "4D"
+        },
+        {
+          "guess": "MUSIC",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 6
+    }
+  ],
+  "puzzle_id": "final-1",
+  "words": [
+    {
+      "answer": "SPORTS",
+      "clue": "Sky ____ football Christmas quiz: Test your knowledge on…",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "Sky Sports football Christmas quiz: Test your knowledge on Premier League, transfers, World Cup and more from 2026",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbElpcDFLQ3BtSDZyeHFsTnFqZXNtbWo0ZGM5WExldUdVelkzOXVaUUlfYVNNU0hMNU9NUXliWkhOU01IMG5BMVBaU1ZHSXl4STh1QWFEdUIxeFAweGlDWHZTU0w2MzFYbDFxUGFUYldmVXk0THh1ZTlkSExwZmNUWS1CTHdTbWpVWnhrRlNFUEtwOG11X1pBRkkzdzhwUDNNTkpmSkpzclFaSG82T0ZkMFVkVnpwcW5OVzg0WmFrZUFFY1ZXT2xwbUVJYWtnenpEWkQyNVRCeUgwdmdEWmFSQ3g0LWF6M2FSLWo2QUdncUhrQQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "PRESS",
+      "clue": "…₹1,214.33 Crore in Support ____ Information Bureau",
+      "col": 5,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1SW51T0lGNU8tZDZRSUlDQnBzNDUzVDhsWlpEeUFlSnBuem1WRGY3eFVwcjhYRkNhQ0NZX0d5d0hvOU9DbXJGc2NNYnVOTWkyNTE3ODVBU0JIWFEtcmhOWnJ1dmswS1Nj?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "JAZEERA",
+      "clue": "Six killed in South Africa by lightning strike during football match Al ____",
+      "col": 2,
+      "direction": "across",
+      "id": "3A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "Six killed in South Africa by lightning strike during football match",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTFlcEdsS1JsMW5RczcxMnNicVlocnNQYXZJV1ZaaHBHNjVWdHRjTlZveVYwQTkyUXYtX0J5Q0VFa3k5N0pEY2o0MUVPcFUwQy1Wd1IyTldnWllGZ2gtTnVBbS00M002YUNxZWNaMEdMaVBqSWlCY19IYi1ZOGo0NzlUb1dNeWhQZ0JWZXFtYTN2ZlNVT2hQbkZBc0FjREFKdXZUdW43ZFVQQ1NKNjV5WGZ2RdIBuAFBVV95cUxOR084Zk1RTnVITUFJQWtydTZNWWwyT2EzWHRWdFpEZTZmNWFiLWVHdjlBU0JybGZraGJSZjd0YlJ4LWx3VXJYNEROSmx2bUFKNy1NQjhwQW5QRkJEY0daVElVSVZyOHRydW9WeWtJT251elUwZFp4QXpHRG9qMVNTZnlzdjFPa01NMkdsaTBfVHo4WHdsSHBWbXZONGVhdFVDRXNYVEtEdU5OYXA0b2w3X3ZjRWI3QVB6?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "KHAN",
+      "clue": "KING MOVIE RELEASE INDIAN",
+      "col": 9,
+      "direction": "down",
+      "id": "4D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "King movie release: When to watch Shah Rukh Khan and Suhana Khan’s film, ticket prices and advance booking",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZEpqdUVfTmV0NGtOS3liOEZJX0NENVBIRjV3Z1lWY242VmFRTzVURHN3NmRrUXVLM05yMnU4OTBXVUhOWVl5bHd3bTlxd1VuS3VKeXJMYXlqc1dJOXFib1VjMDZERWh6ZWJIYnRKaC04NV9vM2FDMlJvcXRjTGZrYlR5T25JTEM1UENCVmZfWU5jUHBJcDl1S2Yxczh2ZTU2MjNXbW1Ua0o1UXpWU3dKUzJnM3Q2ZXMyd1AzSWp6TENiYVFSWmZFUW5OOFk5TkNWNk43Qndta9IB3gFBVV95cUxOdzZLU2tDR2JTUjlHTV9STkZIMEdQb1MxZDVMZWNxOXJzdUFiemtBVEdaWVFJejFsTFpsTlh5TUpoeFFQb0xrSnQwR0hHVTJYWTJJdDlBOTB3NEwtZW1MeG9EemNfTzRETUlQNGRhMVFkejVJUXdXWVZfenVqb2xuRUhpQ1VuODRZTjZleW5JU01RWDFYNG1mZXlObDFkSDZ2S2FVYi1CVXRRWXREczl6eC1kN0xjZHdXaFRFTTE5eEtlWlJsaDlqcHFUMG40TzNmYmtDSjdKeUJXS3BkQ1E?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "MUSIC",
+      "clue": "____ Star Claire Guerreso On The Five Things You Need To Shine In The ____ Industry Medium",
+      "col": 3,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "Music Star Claire Guerreso On The Five Things You Need To Shine In The Music Industry",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3V0R1dYZlBobEstVE9DN1RCLVVvZFMyQURCUGE3ZWszMEdNVFZ4VUFXT0V1YTA4MnE2N3NTbmIxR1VlVnVacGZBZFFJYUdsczh2bkFOZjkxS3hIamZmTVJ5OEZGSldfSGk2RFpCOGdyVTQ2SmhNZmk0TVNHVDJGWWVlZ2hrRS1CejcwQkI2d3prN0YzaklBYkJFMG11WHFiNnpqU2x6aG9HdVZqZU9GUHBEQ0Q5aUlPWVZETExzSXdxOVI1QnQ1OEhGcERJaHJTbUE?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "…a sustainable business model in ____: Devang Sampat, Managing Director, Cinepolis ____…",
+      "col": 6,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "Single screen cinema is not a sustainable business model in India: Devang Sampat, Managing Director, Cinepolis India",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTGlBZjB1Ulg1UEh6OEk5Qk4tM0FjVjhEWm1NYmlGc19VNWtQSVNjc1Yxa19YQkNQeE5VRHhTRzRLUGE4bm9TV1pPUUdGT3MzRW5tMFFSOWhHUkhHNGdYX0lTWmhfUWRCSWtXQWttRDFsejZsSXJ6N25xbEY5enlIdnZ2NzFRSWF2VnN2S3VUdVE4ZUtWQ0lYNU9NUFJTUzZBY1F4UlF5MWZWWWQ3WVdXS0F3cGhpeVJVdEMzYUN2MFVWWDJ3UldlcFItald5bUl2TFVaRlJxV1NQcVdibUFPZWQxNEVVSlpGMnlzVVJsaFV3RlZpVTlUMVRxWTdnS0RxOVBCN01TWGg4Qmw3eE4xZNIBlwJBVV95cUxNZlV5UTBzZ0RWa0doZ0VmNXRkRHpJTTEzNHV5cTZpSlZ6dXV6SWZCdUY1MnVaTTFSVlhybE5SdzdCT1JRLUl2dzVobk80Q2h0eHVjYU5yZjhmTFJkZXZla2Rva1VEWDNjZnNSNWk3R2I4Sk1lOWpaaHVHbzdGNHNXVFlzMkt1V3FKV3hibVc5NEoyMnJrb2hVV00yVl83d0FYLXdWWmFpVlduODAxSlZQMDUzeHdHT0tUc2h4a0RLVEptdk1RRUtiSi1QMFV1NUhqc3VCbzBuMWpoWHloZTZxRWVLbVJLNE9ZMXZRTGd6WHBZdHJhaWxzdXhfTllSVUcyT05DLUNwYkZtbVRMU2NMVU1MSFNMaXc?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "GUARDIAN",
+      "clue": "Brazil dream turns to nightmare for crisis-hit Indian football The ____",
+      "col": 2,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPelJnWTBINUhjWmFlWFAyaGhXQzNRbFFIampraThtakRZM2dVZWVWR2FUWHFaZXh4SnJuWkNvaXF6Tjd4eWxyc3d0RTBWc3dPalJSdFNwa2pVY3kwdGVmdVZEd282TVZpa1V3VV9VQ2ktalg1RUQ4czdyaEtnamdZeHpORllDYVpqWTBHUFVyNVQyZWJ3RWJhMHNyU3p3TFlqSWc?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "JAPAN",
+      "clue": "India, ____ working to improve mobility of skilled Indian…",
+      "col": 3,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-24",
+        "title": "India, Japan working to improve mobility of skilled Indian workers: Jaishankar",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa09QUDZocE42VEtMQThiWTdUTjFQTkVLemhFZVZKMlV4UUVZNmZLaklTZHJhZndxUHotM1F0cUszRldtMjN6Tm5fTzJCYjNxRlN5XzdrQWszSzI1TXhGakhKTW1YU2lMdHM0MXUxNk9aclRLelVGNTBzT2NaTExyU0dpaUt4X0l2X1JWY25kZFZud2gteDFfbWU3T2tLbTlSOXVrSGw1QXdfTEZQaS12OU1KcFdWb1k5TUs4OEdpMVpQcDBTRWxycWI2c2dzTDZWTjF1bDRaTnNqZ0V4NGJJeFJUVnfSAeoBQVVfeXFMTkZTU3BNa1pFOTBTZnBfTjlaVDRxcHA5ZHJFYkQ5anN6X21VTlNFeVNwZThsZXZ5X3NRX1B4Si1NRDZkcE9rQUpfNzEwR1BLaU9XZTJvM1JDM084b3NDdzBObGNHWlVhR2dVVUNUZXhPa3JQVXVRVEtwd3VlS0RoSUd6azFLVHZya3RQTUUtVVh4eGxaTWEyZHJDaGN3dk1yRVJWaWt5cFdZbnQwOW1RanJvRkJmd1RUakloaklaOUR6V2hwbTdjWkYtN2JhalAzcFlZN1RZcERMV1JRaTlCajF3LVpwU0Q0bGNR?oc=5"
+      },
+      "topic": "current_affairs"
+    }
+  ]
+}

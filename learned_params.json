@@ -1,0 +1,12 @@
+{
+  "clue_directness": 0.7,
+  "crossing": true,
+  "headline_share": 0.55,
+  "min_clue_overlap": 2,
+  "quickwins": true,
+  "topic_mix": {
+    "current_affairs": 3,
+    "entertainment": 3,
+    "sports": 2
+  }
+}

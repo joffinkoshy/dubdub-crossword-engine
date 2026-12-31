@@ -1,0 +1,250 @@
+{
+  "grid": [
+    "####NEXT#",
+    "##B##D###",
+    "BOOK#U###",
+    "##W##C###",
+    "##LOCAL##",
+    "#L###T###",
+    "MAGAZINE#",
+    "#K###O###",
+    "#H#HINDU#"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-31",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "NEXT",
+          "word": "1A"
+        },
+        {
+          "guess": "BOWL",
+          "word": "3D"
+        },
+        {
+          "guess": "HINDU",
+          "word": "8A"
+        },
+        {
+          "guess": "EDUCATION",
+          "word": "2D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "LAKH",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "BOOK",
+          "word": "4A"
+        },
+        {
+          "guess": "LOCAL",
+          "word": "5A"
+        },
+        {
+          "guess": "MAGAZINE",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "EDUCATION",
+          "word": "2D"
+        },
+        {
+          "guess": "BOWL",
+          "word": "3D"
+        },
+        {
+          "guess": "LAKH",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "EDUCATION",
+          "word": "2D"
+        },
+        {
+          "guess": "LAKH",
+          "word": "6D"
+        },
+        {
+          "guess": "",
+          "word": "1A"
+        },
+        {
+          "guess": "BOWL",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "4A"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "7A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 3
+    }
+  ],
+  "puzzle_id": "loop-5",
+  "words": [
+    {
+      "answer": "NEXT",
+      "clue": "India need to find rhythm of T20 cricket, play aggressively: Mandhana DT ____",
+      "col": 5,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "India need to find rhythm of T20 cricket, play aggressively: Mandhana",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbWZBYzA3UXNJOWszb1g0TGkyOXhZa19nZHFKM2tlVUJXejJYN0tqMC1NXzNzYkhoTDlKUDQ5OGFjbW82ak1SdDdwTnZUNGhURTE3dDFtcDdJQ1ZIb0RreUdSbzgtelpYcnROanFVN2FRSjkyT2p0UFlTbDd0NDl6WVIzZjkya2lUUUFKcHJzTkFYMXNHQlRtOUgxVElzMnlMVG1R0gGwAUFVX3lxTE93R0xVUDhSYW11WDFyVG53Y1dhMU8tcUpVQkN4bTJxVG5leEF1M1NNb2wwZ0N3Ykcwcm1hdVVBbG0yRDV5d3lkZk1GaHRHNE9BeEY1VmJwT2FaSjdEQkJWZFcxc2RfNHRzT3RfbFdGcXV2M2kxaVQzeU9Rall1bWdib2d5MU5MeDg0dlBoQkJxdnQzejhZMVc5RG1UZnR3U3c1SmhUeXJSZnJZcC1MWTA3?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "EDUCATION",
+      "clue": "School ____ Outlook 2027: AI literacy, teacher preparedness…",
+      "col": 6,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "School Education Outlook 2027: AI literacy, teacher preparedness and affordability to shape India's classroo..",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUGV2dHdZaUZ3eGlqbXVJcE9ERXFNVGNQdkZnZkd3LTNKNU9XeklrcWs3YWhJNm45azl2OG9XbkVaMmotRHp5NmFkTmlxNzF1Wk5yMEZLYUdaWXZCUWdTclZBbVRtNExmNERIU3Q4VE9zWnZFMURwTURleTgyaTFyZWh0UlIyNkNWN2xMdm5HMUY1TW1nVllvYTBqMExuSk9UVzlfV2x6NDYtRy1nazFoVTVSNy00ak1RNEFsZjg4SHVJdFpoLUJCMV9jcTZHMnlYTWFpZkloYWtHYjZEOWs2OWRqZ1p3c3E1aGV6V1hlbGQ0Y0EtN0ZNazJSb1UzZW0tNEdtODZhVEJNWUxKZWdzZXJUNVnSAZoCQVVfeXFMUHotNy15cGNvU2dTUWl3dlV5UzNyNXc3aTRmYWRNUFJlZ2tYNkRGQ0x0UmFicnMzMnJSZm1wZ3YxekEtb1dDS1N3dVNTbHkydmdZbUZqOTNNNmJMSU1OQmRZZDdkSDJ5SC0zaVpBN2loYXRvZWhFamd3MEo3RXJSdTFIRGxuNjk0OS1pVkJMWVdyVGJMYzVvVkRrVFNjcE52MzEyd0dOLTRCQkFJajhpZThLQjN0M0JiUnNFZmNqZGE5M3hKc1k2MV9oMnBMQzlOQ2c5MzctQVJQWmJXMHpobWlGbTdnSnNvSmVGeDg5eGFrcUtuSGJrZFFaMmRrTTd1VHhueHpQNndHRzlxTmd0UDBFbXN6UTBFaFh3?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "BOWL",
+      "clue": "College football ____ game schedule today: CFP preview of Fiesta ____,…",
+      "col": 3,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "College football bowl game schedule today: CFP preview of Fiesta Bowl, two games on Dec. 30",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0pnYjlRSnFwZm5jcDVQR2pkb0d1Y2xPQ2k1ZlVGelhmNlFZTFdSeTFjUjJiS3BzaFpJVmtVNU43cGtWbndCNkdkbS10X05PdXhuS3pESmJIQV83SmF0MEZHc3dUN09hRmNFMUQxMFNMOFFEUEF2aTRXeG1zOWZoT3lLcVRNbzZseTBvTWlCSFQ5VnpIcnNTR2x3MTJSbFdWVHpfUjdMVHUzVXFmUHJZ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "BOOK",
+      "clue": "…mobile phone by a toddler India ____ of Records",
+      "col": 1,
+      "direction": "across",
+      "id": "4A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Maximum songs identified from music played on the mobile phone by a toddler",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjdGcWdDMlRQMVM4M05qYU0tekRHN3E2blpPZWszajN5bmtPby1SSTZnTWNhcEktM3RRdDE5OHRNSWxVM2JTUDctRm0zZjNZNkxPTUVSQm5hd0lZTlZSSXRubExzLU5TMWdKTlBVVEFqTXRvdGtDa1dWMnRfblVHdk5CaE1ETmhxd2M1LWZfMjgzQ0hPb1ZySWRodS1GOVpwVTRzeWFTOA?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "LOCAL",
+      "clue": "Jiving January: Indie Music of the Month ____ Samosa",
+      "col": 3,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Jiving January: Indie Music of the Month",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnJMVEduNTVQSDlmRFRsX0ZEUF9YQWF1MDdpTGVaTzBTX1JyV1VTOUFfSFdhc0NlWVhpRF9EeDMzWmJjQk1nbi14cHUtZDBIQTJpOUJBd0RSOC0xaVZGQmJhbVhmOUl2bC1RdHVpV3drS3dGbmN0RDFEQ1cwc0NEYTBZWFlYbll0eGhWT09yaFZtbVXSAZMBQVVfeXFMTUJyTFRHbjU1UEg5ZkRUbF9GRFBfWEFhdTA3aUxlWk8wU19ScldVUzlBX0hXYXNDZVlYaURfRHgzM1piY0JNZ24teHB1LWQwSEEyaTlCQXdEUjgtMWlWRkJiYW1YZjlJdmwtUXR1aVd3a0t3Rm5jdEQxRENXMHNDRGEwWVhZWG5ZdHhoVk9PcmhWbW1V?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "LAKH",
+      "clue": "35 ____ bedsheets, 28 ____ pillow covers and 8 ____…",
+      "col": 2,
+      "direction": "down",
+      "id": "6D",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "35 lakh bedsheets, 28 lakh pillow covers and 8 lakh blankets stolen from trains in four years, says Ashwi",
+        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQZkpTdEhOZEhWeXRyUW1mV1lsY21FcHJXLTUxNVpKZGsyYk85RVpBZDlIQkVOdGQzNHFNMkJQN2VMeFFscnpzQTVZWGNESDFZd0tKODFoWm9LclNNTGM4Q1B6TzJHMXBhVzBxaGZOc0tSa19LdFVhVVc5MElOU01icDdHcW1qbzg0OGlfd194NC1vb3lFdlNpbkJ0WW1WMDdfbHA4dFlTek1fTWhmZmtnTDBKLW5xTGpadldEVUFXdDdYOVdDYi03Nlp0cUNTQjJPa1VNZTU3c2xpbG1jaDhYSVk2V1d4MUk3VmlEWjZLaF9UODJDSHNVMXFzcWFtRDB1SkZidW0zbzM1Y1JKQlUxdGZZcTFzS1BUS1d0U2FpemJqbHRuUGRHQmtiazBscTdqV29wUGoxRUdVZFNpR25PaEVzRm1EYnI2M1JwcVFVVTlOMFUxSUloRVU1a084eGFvTmRnRWxfU3B0RW1FNmpiZTNOQW1yWEpfRVhWdXVzNjZkVjlVSkp3N21uajA5b2hRc0RlcFV4NGJPUmxUblNGX28tTDVpLXRpQ1FYRm9qdi1nVlo30gG6A0FVX3lxTE1KeEpaMEwzWGFXZEJiQUx4WDRLMXpuNnE2TFE0MzZSbElfQlhhM05SaDRmU1htR1BRWG1GTy1OTEZOWEswLVE5bTd4Uk9JUGpDNEtTUC02ZUlFdWxNTmg0U2h0LTVrTzJNTFRnbEFFWUx6a1hIOTIzRWFhSDhMRzJMenNqd1V0SkJrZDVxVEZGRlRDZi14Nl9DcXFva0RNUGduU2tOTmxrZ19LendYZnEtSDdKWExFeFIyREhrd2FwdGZhRlBuTkJIV1RGR3NCVGJ6aFdKZm9BamJVaTJjQXdtaHBkS1hzOXZkMFRXMkl5d3lXaTdqN2F3YVlkSlJTUzBBS1dLalpkMGhHeEhjV3hLdFh2NFh5WDFwejJWZ1RUaHVPaDNuVzVZMzNQek5ubHZfQlAtQ0NoMW1mTC12RmVDM25hbk8wM0F2ajRwQV9rd2NUcm5XcGtPUVBnVW5NTFJPdzdwa2pCZElfN042YVVuZEVmVXlQdlFNN253ZGsyc1U2TDdLQThQRXlvSnVkbGtlbUZYUVlzRi03X0lWbmF1RUtobjBGQVNNVGo5MVhiN2dCLTNxUUU1WUE?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "MAGAZINE",
+      "clue": "…With Pakistani Artistes Open ____",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "Film Workers' Body Slams Neetu Kapoor, Bollywood Celebrities Over Dubai Gathering With Pakistani Artistes",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaVYwTjF4eV83UG53ZEd5ZE9EQ3piSTZIWHQ4TnZmTXp0MXpMM0t4MGMxSDd2U3h0Vkl0YXZ1cW9RWmlfRk1KUkxSZXN1dWxwSDVoRVdZWUk3TTVNeU91ZWp4amtqNmFEbWo1TUljam5hQmtLVVJIQ2JUdFJXdE5OWlVpT05NOEtnbEpOMEJ1Q1UzcFAtSHNUREllMHltZmhfUUtRY19WdF83Y011bmNwTlMzVFN0YUgxbHl5NG9VUVlBNmQ4OG5kcFJxdUozTEozbFJ4VHlFMmZBb3ZrYnc?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "HINDU",
+      "clue": "New Zealand great Kane Williamson knighted for services to cricket The ____",
+      "col": 4,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-31",
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXNVNFJac3VqOWtvUnhvanpUVUtOLW1DTzZ6eWFOTWNHRGc4TjUwdnBRSVhoMlprdDB1WmJ3cEpMWkhVOVQ3aFhYVEhfM3dZSkJZTUxlZ0RPdW9zeGRTbWxaMmxrVXJkbV9PZTZqNHBzM3pYSlZMM2xaWHlGSEE0N0Fnc25MeV9yVU1EeHYzQWtyWUE3WkhJWHd2ZXltVGpwd3g1TDBsUURsdnJrNkZtMms1V3NvYXJybjc0LW1IbVRrb2fSAcoBQVVfeXFMT29LdTJqczRjY0xLSTZWVWNfQkE2bC1LWU1hRDZvUVFGdXFsSmNqZjI2WjROZ0xWb1ZmWUJXc2wwSXM2Y083VHAzQ1hENVZKN2NDMlp6MFZvZGtka01Wc2Q0QUQ5Mlh5VzVCcW1iS3NDamRNbGd1Zm1pWWRpT0RFSjZIcjhzZXg0bTl4QmF6cHhwYjY4RDFkM1ZoYTJBVHBZdWlCU2JYMXhhSVQyTDR1dmVmY2p4dTZlUHZXeFVQVUtPQnlkSjl2MkRFUQ?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

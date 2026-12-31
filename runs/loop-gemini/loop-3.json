@@ -1,0 +1,238 @@
+{
+  "grid": [
+    "###VICE##",
+    "#####H###",
+    "#####I###",
+    "#T###N###",
+    "#INDIAN#P",
+    "#M##N###R",
+    "#E##D###E",
+    "ASK#I###S",
+    "###MAJORS"
+  ],
+  "mode": "live",
+  "news_date": "2026-12-29",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "SOUTH",
+          "word": "2D"
+        },
+        {
+          "guess": "TIMES",
+          "word": "3D"
+        },
+        {
+          "guess": "TENNIS",
+          "word": "8A"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "4A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "5D"
+        },
+        {
+          "guess": "PRESS",
+          "word": "6D"
+        },
+        {
+          "guess": "ASK",
+          "word": "7A"
+        },
+        {
+          "guess": "CHINA",
+          "word": "2D"
+        },
+        {
+          "guess": "MAJORS",
+          "word": "8A"
+        },
+        {
+          "guess": "VICE",
+          "word": "1A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 8
+    },
+    {
+      "attempts": [
+        {
+          "guess": "ASK",
+          "word": "7A"
+        },
+        {
+          "guess": "VICE",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "4A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "5D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 4
+    },
+    {
+      "attempts": [
+        {
+          "guess": "VICE",
+          "word": "1A"
+        },
+        {
+          "guess": "INDIAN",
+          "word": "4A"
+        },
+        {
+          "guess": "INDIA",
+          "word": "5D"
+        },
+        {
+          "guess": "ASK",
+          "word": "7A"
+        },
+        {
+          "guess": "PRESS",
+          "word": "6D"
+        },
+        {
+          "guess": "CHINA",
+          "word": "2D"
+        },
+        {
+          "guess": "WIRES",
+          "word": "3D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 6
+    }
+  ],
+  "puzzle_id": "loop-3",
+  "words": [
+    {
+      "answer": "VICE",
+      "clue": "First part of the leader speaking at Nehru Memorial College.",
+      "col": 4,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at Nehru Memorial College Golden Jubilee celebrations in Karnataka",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMFNMbldWZ2pmVUdzUkN5NnVGUGVzeEFaNHNXSDVSNlZjUkVIMW5SaUlMVV84TTlIMHdmSndmTEtMczE5YkUxbWhOZlFmaUEtTWpMaGdESGRkOWlxM2RXT1V1OFpBTGdfNVZoei0zUTJpZjhxNmdua2N1Y18wR0pVa2thZUg2aGFITkRqcWRvNUxablg5LU8yNjdXYTBCOTZWRElCQ1BEYnlaMm84VVBvbFRuUDFFY05XZU1udWk2bndROUZYeUo3eG5QVlVTUGstc0xwNDZUaEllWDZ2TVpXSUF6TVlDVm1ERjU2VjkwaTZlbWhZclRhVVJHSllMNDVIRmFXX0FSRURGd29HTVoxWmZNbkloREVGT0hHVTRiWjBqSHEzT2phcDRpWlkxYkYtcndzTmZvb1ZyTU5xaUg3cjIwUzM?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "CHINA",
+      "clue": "First word in the Morning Post newspaper's origin.",
+      "col": 6,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Chinese tennis star hits an ace with investment in US$1b AI start-up",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1ZhNjNKOUlTTVR2TWhHdXNJYzU3Y3Bral84Q2l2YnJ3UEw4dzI1UW81TGRZcnRsejRlUmpFUjJxcjJVTnUxczJOWWRZYU5yU2F0ejZRamdwY3R0ZDZ2U1pLc3lhYWRqTnpKRlNjS1EtT3BiMGZJdUNBQU1NSTh5WmUtZldRRlF6cFczYk9lNEQtVTQ2Ynh1UlhlbTEzVmtIVXF1enVZcjVsNFN5cm9hUGZSaFlBMEp6OXZHSmZRS1hpdzAtWHfSAcYBQVVfeXFMUHBlYklOZEpiOHNMTmx2Wmo0dVNBVjdKMFc2eWVPWmhYX1dqN2VESVZKUkJCc1NtMmYyME1STXNqWXJWaHdtVHdzOTFrMVdJUm5YS2ZGTzhtaE9OTGhac0VjVmJZcmE0TDJnODN0NTI3M1lKbDV2c2NHUUVfdzdRMTB2VkR3Vk9hTWpMRjFjUkNuWkxGVGpNWUI5ZHBBNjU4VjY1bTlfUVRCeXhKOTllQ0hKSWFvU0wyMEJEaGM0QTM4NHBBYUJR?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "TIMES",
+      "clue": "Publication reporting on the English cricket figure.",
+      "col": 2,
+      "direction": "down",
+      "id": "3D",
+      "row": 4,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Well-known English cricket figure could face sexual assault and spiking charges",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVUlpMWZtdHNLVE8tRzF6YllQdk9sakZ6cDQyRms0NDY0MjJXZ2plZWZwV1lkRHh3SThVNTY5Z1I3aUNhdF9CUWhRd0N2aXJ3cDhPV3JlN1lFQjZGdnc3ZUY3amd5MGxkeDU3dFQzUEQ0Ylo1d3BTUUs0eXdnNW02S3RSMTh2MFd0Uk5xVklSUEFIMXF3UktEVjMwemJNcnJmRUxzNmZrMmlfR0VGb3lrdkE0Qzg4YmZCc1VodXh5VmNLS1NIVHc?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "INDIAN",
+      "clue": "72% of these techies are willing to switch careers.",
+      "col": 2,
+      "direction": "across",
+      "id": "4A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNoQ01PazBMU3luNG1IVlZENlF0MkNmcmJoMlZIb0dWX2RHd3VWMXk2V1NhVWpQOEY3MEFBQzVtWW1QeWtGSklUT281V1k5bmlIbFhnUk9LV2tHaG9icElkSEVOYVFfaHVHS0VIOTNJYkU0TjdtaXI5bk9pWFlkbTNuT25GYUxDQTZrUVBPbTlpbnN5eE9ocE9qei02R09BdE1MWFdpMll3Q0xMSXc1MXhlX3ZlVU4tWkVGdUlOeHo2Ujh1Zmx5QTJ2cjBWS0ZiLXFnMGFB0gHbAUFVX3lxTE5NMXZDaEdldEdGT1NKcjhTOHRQaVNzM1RHVWQ3aW1NeHBKMjl5UGZxdXVZY2NfT01Cb1NnMzV0ZWI0X3dzaGJ2NTFwVU1IOVkxVjJhd05NbUhCaks0cTBKekMxa3BQai1CTTgwMC1oRTlxTGtNYTUyaDlDRFprZjZ2bDZaTDFoOW1NbTNwckxGbENzc054bWt0NDQ4c0tUaUROckl5emszQ05mbFZIZGQ3ZGVmd2lrWWtZTWVjUUNjTE1uTjM2Z09GNnh2ZjVXRF9UbElnaXpjb1lLVQ?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "INDIA",
+      "clue": "Where businesses must follow key rules for AI chatbots.",
+      "col": 5,
+      "direction": "down",
+      "id": "5D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Deploying AI Chatbots in India: Key Rules and Safeguards for Businesses",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDBDNlJYNldldUlTMk8zZE5UUUZ3Q3hCZ1hQRXowNEEwa255b2RWUlZwMHBBZDhFLU5QVjFhYmtCU3FDUE5oQ2NpWTZ6U1k3VVp0Yzlxc0t3ZkJxQXpJTGwtM0hkLXhHcC1wTTV3Wkh1NmxCWUtkbHZPZDNJa1M1RlljMnB2RENlSFoxcElB?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "PRESS",
+      "clue": "Bureau providing the PIB Backgrounder.",
+      "col": 9,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "PIB Backgrounder",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1VkMHpxM0ZhSVM2TUVXZWlvd1Zsbk1WREo0ZG9BcExweEstVU5YeDFQM0RjME5CaFhKX1htTFBEbENSQ210RjdSbDhVZ1hYMlBTeHVfbVBOUnlBWTgxbHRuaGhOSEhreWFfVl9PcWFmd3pXNG1iV1Blbm8xWFdKOFY2bGVmYmg5OUE?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "ASK",
+      "clue": "Prefix for both Maps and Music in a playlist story.",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 8,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "I combined Ask Maps and Ask Music to create a near-perfect road trip playlist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3J6LTdiVXNYejJJbDBVUmpTR0RKb2I4Zm1BSWVuUG5RSjNBUTVZQ3NjajV6ZTYtZFlMbHplS0phb0hLUS1DQUxlVUhfX0txVzVaMDNrUW5IZ19zOTBscHFubzdZMmZyS2d6UXpoRUVPS0Y5VklRbnZpX3ZBMXRSZVhLSHZVcXlaUG9tVG8yMWU5T3pFSllMdw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "MAJORS",
+      "clue": "Tennis publication covering Musetti and Alcaraz.",
+      "col": 4,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "No break point conceded and still in dazzling form: Musetti beats Alcaraz and reaches the Six Kings Slam final",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVE2Y0Z2cHlLUUF3SUlJYm9Ya3hXWWpzakkxU19tZWY5MWxJOFpZeUJvdHlTblJEZDdEeXVOQnZGTXY3b0dMeGJFUU1CdVF1VVBPbGUwbkpyY1hjNTdJbjhxSFk3Z3FBTkRwSXR1dDRpaFVRdzNHQlBCNkdoendWOGJtcU1NVnMxRm5XN3Vobm9fLUhqdEdMSHFBSjlsWkFZNm1iOEpEV1lBYTJQcUl0UmhkSEMwQjZjQjdVaU9xQVBrNHR1UXN0Mg?oc=5"
+      },
+      "topic": "sports"
+    }
+  ]
+}

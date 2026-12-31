@@ -1,0 +1,250 @@
+{
+  "grid": [
+    "#VICE####",
+    "F###X##A#",
+    "OLYMPICS#",
+    "O###R##K#",
+    "T#PRESS##",
+    "B###S#K##",
+    "A###S#Y##",
+    "L########",
+    "LIVEMINT#"
+  ],
+  "mode": "mock",
+  "news_date": "2026-12-29",
+  "news_source": "rss",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "FOOTBALL",
+          "word": "3D"
+        },
+        {
+          "guess": "OLYMPICS",
+          "word": "5A"
+        },
+        {
+          "guess": "SKY",
+          "word": "7D"
+        },
+        {
+          "guess": "VICE",
+          "word": "1A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "ASK",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "EXPRESS",
+          "word": "2D"
+        },
+        {
+          "guess": "ASK",
+          "word": "4D"
+        },
+        {
+          "guess": "VICE",
+          "word": "1A"
+        },
+        {
+          "guess": "FOOTBALL",
+          "word": "3D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "",
+          "word": "6A"
+        },
+        {
+          "guess": "SKY",
+          "word": "7D"
+        },
+        {
+          "guess": "",
+          "word": "8A"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 5
+    },
+    {
+      "attempts": [
+        {
+          "guess": "VICE",
+          "word": "1A"
+        },
+        {
+          "guess": "PRESS",
+          "word": "6A"
+        },
+        {
+          "guess": "LIVEMINT",
+          "word": "8A"
+        },
+        {
+          "guess": "",
+          "word": "2D"
+        },
+        {
+          "guess": "FOOTBALL",
+          "word": "3D"
+        },
+        {
+          "guess": "ASK",
+          "word": "4D"
+        },
+        {
+          "guess": "",
+          "word": "5A"
+        },
+        {
+          "guess": "SKY",
+          "word": "7D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 6
+    }
+  ],
+  "puzzle_id": "loop-3",
+  "words": [
+    {
+      "answer": "VICE",
+      "clue": "____-President calls upon educational institutions to…",
+      "col": 2,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Vice-President calls upon educational institutions to prepare students for emerging opportunities in AI and technology at Nehru Memorial College Golden Jubilee celebrations in Karnataka",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMFNMbldWZ2pmVUdzUkN5NnVGUGVzeEFaNHNXSDVSNlZjUkVIMW5SaUlMVV84TTlIMHdmSndmTEtMczE5YkUxbWhOZlFmaUEtTWpMaGdESGRkOWlxM2RXT1V1OFpBTGdfNVZoei0zUTJpZjhxNmdua2N1Y18wR0pVa2thZUg2aGFITkRqcWRvNUxablg5LU8yNjdXYTBCOTZWRElCQ1BEYnlaMm84VVBvbFRuUDFFY05XZU1udWk2bndROUZYeUo3eG5QVlVTUGstc0xwNDZUaEllWDZ2TVpXSUF6TVlDVm1ERjU2VjkwaTZlbWhZclRhVVJHSllMNDVIRmFXX0FSRURGd29HTVoxWmZNbkloREVGT0hHVTRiWjBqSHEzT2phcDRpWlkxYkYtcndzTmZvb1ZyTU5xaUg3cjIwUzM?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "EXPRESS",
+      "clue": "…hero like God’ The Indian ____",
+      "col": 5,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Days after dig at King, RGV says Bollywood needs to learn: ‘Stop treating hero like God’",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkhKcERGWDFIbWdHSXczUktMNGcxbUNqR0t1bmctUWlwNGpnNC01ZGRPLXZEbC16VnlhUUNZVXhvSTNnMjB2RjJEQVFNTXh5VWk0a1BWa3h2MWZMM0FKV1ItV2pQNEhPSE11Mm1KZDNVTEZ6M3hOWWpBb2M4VWx6MDhjNjdSRG9KZ1hJZjRqUlIwTGFtNGhfbGg4S2V6d0J2bzlIWkdncVpaWlc1Q1VJTGZ5cU5adUdvRXkxWUpXVnoyR0VQWm5Ld09RX1l2aFRQM1p2OU4tZ21xcTN4Z2FqcWFab9IB6gFBVV95cUxQdFZSSDV1QS1YVXkwbW5kNk1sOGFaWjlmNVowejlmVkwtYlUyRElvbklnTXoyVnltVlREeEFQeWRkMEt5dEQ4UFpvMlNnZTdjaTlSWkhWdW01Y2xmNWlNbXN0c0FvR3lLcGJ3U0ZSeHJsS3NKM2FWalJ1eGtuXzd3eG1pcGo5NWNpODcwODlXRGRveEV5OWktY0s3anIyWFpmZ3dZR2hPME9wUURHWmNqQVhGOG1QbWRPUlFtcUxZRVZZMzBGQjUyR1BvQ0JScDdEbkxkVkl1WXZyTGtRSUFaUnV1dEE0S2ZSWFE?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "FOOTBALL",
+      "clue": "College ____’s Newest Hall of Famers to Take Center Stage at Chick-fil-A Peach Bowl",
+      "col": 1,
+      "direction": "down",
+      "id": "3D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "College Football’s Newest Hall of Famers to Take Center Stage at Chick-fil-A Peach Bowl",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWlvZ1p2U1VRbUJMVE54OEZmVHVDTExETVNRMFIyaklISjhlUG9waXc3bW44U2phb3hwYjFlbnB1cFN5UXNUdnU2VTUzWGxQUXpDX1FNRFBVRlF0TElLeUJnXzctVEltSGNyZm5YekdVUjA3c191WXU0S21WR2xHOE9LOFZqd1dteUF3YlJwcW5ma0RyWFhKUXRnRlM0M3FYNXVXMFRaY3dOU3FCT3dMc2NiX0x1ajRMQlpWTUdtUHVDWVNmYXkxRGZ4X3VmRm5Qa01pNQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "ASK",
+      "clue": "I combined ____ Maps and ____ Music to create a near-perfect road trip playlist",
+      "col": 8,
+      "direction": "down",
+      "id": "4D",
+      "row": 2,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "I combined Ask Maps and Ask Music to create a near-perfect road trip playlist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3J6LTdiVXNYejJJbDBVUmpTR0RKb2I4Zm1BSWVuUG5RSjNBUTVZQ3NjajV6ZTYtZFlMbHplS0phb0hLUS1DQUxlVUhfX0txVzVaMDNrUW5IZ19zOTBscHFubzdZMmZyS2d6UXpoRUVPS0Y5VklRbnZpX3ZBMXRSZVhLSHZVcXlaUG9tVG8yMWU5T3pFSllMdw?oc=5"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "OLYMPICS",
+      "clue": "…events from January to March ____",
+      "col": 1,
+      "direction": "across",
+      "id": "5A",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "India’s 2027 tennis calendar: Five ATP Challengers among 18 international events from January to March",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmlUa0RiQmN0X0RITzkta3F2ZnZyMzFRdE9lOS1TLTRWZTktaHVGTkZPNFJBQmJTWEZOZXJ1blZ2ZEgxSVVYSWdHc0R2YndCYmZnRzNLdUstN0xIbW43aU1hR1lERUktd2E0LTg4dlM2d0FpQTc0RFhKLXVuTDlxdGhlWkNSd2dMWDFzSnVROHN5dmhDUWtfNUR1ck9sUXBUMDNMamt3?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "PRESS",
+      "clue": "PIB Backgrounder ____ Information Bureau",
+      "col": 3,
+      "direction": "across",
+      "id": "6A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "PIB Backgrounder",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1VkMHpxM0ZhSVM2TUVXZWlvd1Zsbk1WREo0ZG9BcExweEstVU5YeDFQM0RjME5CaFhKX1htTFBEbENSQ210RjdSbDhVZ1hYMlBTeHVfbVBOUnlBWTgxbHRuaGhOSEhreWFfVl9PcWFmd3pXNG1iV1Blbm8xWFdKOFY2bGVmYmg5OUE?oc=5"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "SKY",
+      "clue": "____ Cricket Podcast: What went wrong for England in second-Test defeat to South Africa?",
+      "col": 7,
+      "direction": "down",
+      "id": "7D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Sky Cricket Podcast: What went wrong for England in second-Test defeat to South Africa?",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc21ZTlItck5pa09YbERsNFB4Sml4ZHZIYk0xR3dOekNKWlZ5Rmo3d1VHYWktR0paVC1NZkVXWWxjTXFoZkY1eEhJTGZvd0JpMnBTZVJxQlhEaDVsanRrXzVPWExqV3p5TE1HT3IyaHE5SFZsTDBuRGlzTGttS1dQcEdBZEZSdHlVM1Y5eXBJVnVFYmdrNEVnUlhacGN2U3hpVm5iWnlHQ01kRGpFYjJsRlFiQlVaUQ?oc=5"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "LIVEMINT",
+      "clue": "Match Group’s India business revives as Tinder takes dating offline ____",
+      "col": 1,
+      "direction": "across",
+      "id": "8A",
+      "row": 9,
+      "source": {
+        "published_date": "2026-12-29",
+        "title": "Match Group’s India business revives as Tinder takes dating offline",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYkttcWxvSjlCVVhLYUFoLUFXN1RsOGdvQTNMTFoxU0drdTAzS1JIbHhsSlNYeF9XMS1veGJvN3RSVnNEU25iNjhObmlIWkhEeTBtUFVLZVh4bzdFTGhFNG9CeW5HN1NKU2NwWld2Qjg1Wmg2a3FxWUczaDZ3U0lFcjZ3MXFsYldxTVMzcE5xZGpDZmJjeXdQLUtJbEF0ZnNqVzVzNlBMSlk0Q01nMGwxaEFBUU9Ybm5xaGV4cHd3aG9CbjZBak9VQkxCQzI2QUl5OUZBctIB2gFBVV95cUxPMnNGLVFRcEV4czdkUUdwMHlQaVI3eXZIYWVnbzN1TXFnYlV3c3F1Wi1heTRSZU9DUnh6cGMtV0ZCcTlkSDFZQTJxbG12UkRWNTM0NGhOWlFqVjdqMEg5eDdaajdlZFFUMTg5VkptU0xNWVJGb0gyT3ljQ0R2OWZ3QVRSNEtlaExJWmU2VVI2dlRGX2RYY19WTTlIV280Nlpzc3dGcEV2NzJmR0dnOEU2MlY4ejhXX3hnajNDMW0zQTlGR2tDcC03eWxvSDZEd192YjZzazl0R1pCZw?oc=5"
+      },
+      "topic": "current_affairs"
+    }
+  ]
+}
