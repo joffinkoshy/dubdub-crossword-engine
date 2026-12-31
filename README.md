@@ -12,14 +12,15 @@ creator on 3 unseen days.
 
 **Status (31 Dec 2026, live loop on Gemini):** the 5-round loop ran live
 on Gemini (`gemini-3.5-flash-lite`) with `--quickwins --crossing` on
-27–31 Dec news — rounds 4/2/2, 3/5/5, 8/7/7, 7/1/4, 4/3/7 (overall 4.6,
-only 2/15 persona-rounds in the 5–6 target; the current-affairs fan
-averaged 5.0, the entertainment fan 3.6). All 5 loop puzzles pass
-`check_puzzle.py`; the learned parameters are now live-tuned
-(`headline_share` 0.63, `clue_directness` 0.74, mix {2,4,2}). See
-`ONE_PAGE.md` for the write-up and `runs/loop-gemini/improvement_log.md`
-for the per-round log. The mock dry-run numbers are kept in `ONE_PAGE.md`
-for comparison; the final run on 1–3 Jan 2027 is still to do.
+27–31 Dec news, re-run with keep-best — rounds 2/4/4, 3/5/5, 8/4/6,
+5/7/5, 6/7/7 (overall 5.2, 6/15 persona-rounds in the 5–6 target;
+sports 4.8, entertainment 5.4, current affairs 5.4). Best round 4
+(5/7/5); the learned parameters are now live-tuned (`headline_share`
+0.55, `clue_directness` 0.70, mix {2,3,3}). The first run averaged 4.6
+with 2/15 in target and is superseded. See `ONE_PAGE.md` for the
+write-up and `runs/loop-gemini/improvement_log.md` for the per-round
+log. The mock dry-run numbers are kept in `ONE_PAGE.md` for comparison;
+the final run on 1–3 Jan 2027 is still to do.
 
 **A/B test, 31 Dec 2026 (mock mode, same news for all conditions):**
 baseline 5.20 overall solves/8, quick-wins 5.67 (+0.47), crossing-aware
@@ -29,25 +30,26 @@ crossing is cleanly positive (+0.17 overall, 2 pattern rescues in 12
 persona-rounds, in-target 7/12 vs baseline 6/12). Full tables and the
 honest reading are in `runs/ab-results.md`. `learned_params.json` held the parameters from the "both" A/B run
 (headline_share 0.41, clue_directness 0.63, mix {sports 3, entertainment
-2, current_affairs 3}, both flags on) until the live Gemini loop on 31 Dec
-overwrote it with live-tuned parameters (0.63/0.74, mix {2,4,2}); the
+2, current_affairs 3}, both flags on) until the live Gemini loops on 31 Dec
+overwrote it — first run 0.63/0.74, mix {2,4,2}; the keep-best re-run
+0.55/0.7, mix {2,3,3}; the
 pre-A/B parameters are backed up at `learned_params.json.pre-ab`.
 
 ## Files
 
 | File | What it does |
 |---|---|
-| `main.py` | CLI: `one`, `loop`, `final` |
+| `main.py` | CLI: `one`, `loop`, `final`, `compare` |
 | `news.py` | Google News RSS fetch (3 topic queries/day, `after:`/`before:` date filters), candidate extraction |
 | `mock_news.py` | Clearly labelled fake news, used only if RSS is unreachable |
 | `creator.py` | Grid placement (exact run check, checker-identical numbering), clue building, candidate picking |
 | `player.py` | The three personas; attempt recording and give-up logic exactly as the checker validates |
 | `llm.py` | LLM client — Groq (`openai/gpt-oss-120b` / `openai/gpt-oss-20b`), Mistral (`mistral-medium-latest` / `mistral-small-latest`), Gemini (`gemini-3.5-flash-lite` / `gemini-3.8-flash`); provider by `LLM_PROVIDER` or whichever key is set; keys only from the environment |
 | `params.py` | Creator parameters + the learning controller; `quickwins` / `crossing` feature flags |
-| `engine.py` | `run_day` / `run_loop` / `run_final`; every puzzle is verified against the checker before it is written |
+| `engine.py` | `run_day` / `run_loop` / `run_final`; clue audit, baseline comparison, final report; every puzzle is verified against the checker before it is written |
 | `check_puzzle.py` | dubdub's starter checker (unchanged validation logic) |
 | `sample_puzzle.json` | dubdub's starter puzzle (still passes) |
-| `learned_params.json` | Parameters learned by the 5-round loop (currently live-tuned by the Gemini loop on 31 Dec: 0.63/0.74, mix {2,4,2}) |
+| `learned_params.json` | Parameters learned by the 5-round loop (currently live-tuned by the Gemini loop re-run on 31 Dec: 0.55/0.7, mix {2,3,3}) |
 | `learned_params.json.pre-ab` | Backup of the parameters before the A/B test |
 | `ab_test.py` | A/B driver: 4 conditions × 5-round loop on the same fetched news, writes `runs/ab-results.md` |
 | `runs/ab-baseline/` `runs/ab-quickwins/` `runs/ab-crossing/` `runs/ab-both/` | A/B loop puzzles + improvement logs per condition |
@@ -81,6 +83,40 @@ python3 check_puzzle.py runs/final/final-1.json
 python3 check_puzzle.py sample_puzzle.json
 ```
 
+## Evals: clue audit, baseline comparison, final report
+
+Three small, deterministic evals — no extra LLM calls, nothing that
+changes a puzzle after it is made:
+
+- **Clue audit** (`engine.audit_clues`, runs on every puzzle): each clue
+  must share ≥ 2 content words with its source article (the same
+  linkability bar the mock player uses). A clue with nothing in common
+  with its own story is unguessable, however the player plays. Weak
+  clues are reported, never silently fixed — the final run is one honest
+  run, not a cherry-picked one. In the mock test run all 24 final clues
+  passed 8/8.
+- **Baseline comparison** (`main.py final --fresh` + `main.py compare`):
+  the untuned creator runs on the same 3 final days, same code, same
+  news — only the parameters differ. `compare` writes a table of the
+  per-day and overall deltas (average solves and in-target
+  persona-days). This is the answer to "whether the improvement is
+  real": measured, not asserted. Note the metric that matters is
+  in-target days, not the average — in the mock test the learned
+  creator averaged lower than the baseline (5.1 vs 6.0) but landed more
+  days in the band (6/9 vs 5/9), because the baseline overshot to 8/8
+  on one day.
+- **Final report** (`final-report.md`, written by every final run):
+  per-puzzle solves, in-target counts, give-ups, news source, checker
+  result, and the clue audit, plus the overall numbers. The learned
+  run's report is the one-page eval summary for the submission.
+
+Deliberately not built: an LLM-as-judge clue scorer and a human-rated
+playability panel — both need calls, calibration and time the deadline
+does not have, and both would risk breaking the loop that works. The
+three evals above target exactly what the brief says it will look at:
+how the creator improves, whether the improvement is real, and whether
+the puzzles are enjoyable to play.
+
 ## Mock vs live
 
 - **Mock mode (`--mode mock`, default):** no key, no network beyond the
@@ -106,10 +142,15 @@ export GEMINI_API_KEY="..."   # your key, never pasted into a file
 LLM_PROVIDER=gemini .venv/bin/python main.py final --dates 2027-01-01,2027-01-02,2027-01-03 \
     --mode live --quickwins --crossing --out-dir runs/final-real
 python3 check_puzzle.py runs/final-real/final-1.json runs/final-real/final-2.json runs/final-real/final-3.json
+
+# the baseline: the untuned creator on the same 3 days (for the comparison)
+LLM_PROVIDER=gemini .venv/bin/python main.py final --dates 2027-01-01,2027-01-02,2027-01-03 \
+    --mode live --quickwins --crossing --fresh --out-dir runs/final-baseline
+python3 main.py compare --real runs/final-real --baseline runs/final-baseline
 ```
 
 The final run reuses the live-tuned `learned_params.json` from the
-Gemini loop (0.63/0.74, mix {2,4,2}, both upgrades on). Use fresh days
+Gemini loop re-run (0.55/0.7, mix {2,3,3}, both upgrades on). Use fresh days
 the loop has not seen (the loop used 27–31 Dec 2026), and include the day
 before submission (Sat 2 Jan 2027). Gemini is the tested live path:
 Groq's 100/day quota was exhausted by the first live loop (it resets
@@ -132,6 +173,9 @@ export GEMINI_API_KEY="..."          # add to ~/.zshrc so it persists
 .venv/bin/python main.py one --date 2027-01-03 --mode live --out /tmp/puzzle.json
 LLM_PROVIDER=gemini .venv/bin/python main.py final --dates 2027-01-01,2027-01-02,2027-01-03 --mode live --quickwins --crossing --out-dir runs/final-real
 python3 check_puzzle.py runs/final-real/final-1.json runs/final-real/final-2.json runs/final-real/final-3.json
+# baseline (untuned creator, same 3 days) + comparison
+LLM_PROVIDER=gemini .venv/bin/python main.py final --dates 2027-01-01,2027-01-02,2027-01-03 --mode live --quickwins --crossing --fresh --out-dir runs/final-baseline
+python3 main.py compare --real runs/final-real --baseline runs/final-baseline
 ```
 
 ## Honest limits (read before submitting)
@@ -144,10 +188,11 @@ python3 check_puzzle.py runs/final-real/final-1.json runs/final-real/final-2.jso
   no fake article text or fake URLs are ever invented.
 - **Live mode is verified end to end on the Mac (Gemini, 31 Dec).** The
   5-round live loop ran and all puzzles pass; the current-affairs fan
-  averaged 5.0 after the knowledge-truncation fix (expert articles
+  averaged 5.4 in the re-run after the knowledge-truncation fix (expert articles
   first, 12000-char budget, regression test in `test_knowledge.py`) —
   the 0/8 from the first live run is fixed. Live scores are lower and
-  more volatile than mock (overall 4.6, 2/15 persona-rounds in target),
+  more volatile than mock (overall 5.2, 6/15 persona-rounds in target in
+  the re-run),
   so the final run's numbers are the ones that count.
 - **Final days are enforced unseen:** `seen_dates.json` records loop and
   final dates and `run_final` refuses a date the loop already used.

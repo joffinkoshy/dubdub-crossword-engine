@@ -56,14 +56,28 @@ def main():
     p_fin.add_argument("--out-dir", default="final")
     p_fin.add_argument("--quickwins", action="store_true")
     p_fin.add_argument("--crossing", action="store_true")
+    p_fin.add_argument("--fresh", action="store_true",
+                       help="ignore learned_params.json; run the untuned "
+                            "creator (baseline for the improvement "
+                            "comparison)")
+    p_cmp = sub.add_parser("compare", help="compare two final runs "
+                           "(learned vs fresh baseline)")
+    p_cmp.add_argument("--real", required=True,
+                       help="out-dir of the learned-params final run")
+    p_cmp.add_argument("--baseline", required=True,
+                       help="out-dir of the fresh-params final run")
+    p_cmp.add_argument("--out", default=None,
+                       help="where to write the comparison (default: "
+                            "<real>/comparison.md)")
     args = ap.parse_args()
 
-    if args.mode == "live" and not llm.llm_available():
-        print("live mode needs GROQ_API_KEY in the environment; "
-              "falling back to mock mode.")
-        args.mode = "mock"
-    print(f"mode: {args.mode} "
-          f"({llm.provider_name() if args.mode == 'live' else 'rule/template fallback'})")
+    if args.cmd in ("one", "loop", "final"):
+        if args.mode == "live" and not llm.llm_available():
+            print("live mode needs GROQ_API_KEY in the environment; "
+                  "falling back to mock mode.")
+            args.mode = "mock"
+        print(f"mode: {args.mode} "
+              f"({llm.provider_name() if args.mode == 'live' else 'rule/template fallback'})")
 
     if args.cmd == "one":
         d = parse_date(args.date)
@@ -91,7 +105,7 @@ def main():
             ap.error("--dates needs exactly 3 dates")
         results, parameters = engine.run_final(
             dates, args.mode, args.out_dir, quickwins=args.quickwins,
-            crossing=args.crossing)
+            crossing=args.crossing, fresh=args.fresh)
         print("\nverifying with the standalone checker:")
         import subprocess
         files = [p for p, _ in results]
@@ -102,6 +116,10 @@ def main():
             print(r.stderr, end="")
         print("all final puzzles PASS" if r.returncode == 0
               else "CHECKER FAILED - do not submit")
+
+    elif args.cmd == "compare":
+        out = args.out or os.path.join(args.real, "comparison.md")
+        engine.compare_final_runs(args.real, args.baseline, out)
 
 
 if __name__ == "__main__":

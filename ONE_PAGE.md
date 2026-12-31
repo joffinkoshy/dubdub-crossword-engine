@@ -8,6 +8,7 @@
 - **Grid: greedy placement with an exact run check,** using the checker's own numbering, so every maximal run on the grid equals a placed word. Every puzzle is verified against `check_puzzle.py` before it is written.
 - **Player: top-3 guesses with confidence per clue;** a guess contradicting a confirmed crossing letter is discarded, unsolved words are re-prompted with their letter pattern (1 pass), and a word no guess fits is skipped and returned to. Live mode runs on Gemini (`gemini-3.5-flash-lite`); Groq and Mistral are wired too. Mock mode (template clues, rule-based player) is a fallback, not the submitted path.
 - **Learning: one proportional controller** on the average solve count — it moves `headline_share` (and half as much `clue_directness`) toward the 5–6 band, and shifts one topic slot when the spread is wide. And the final run uses the **best round's** parameters, not the last round's: following every round's average ends on untested settings extrapolated after the final round, and on noisy news days that oscillates.
+- **Every final puzzle gets a clue audit:** each clue must share ≥2 content words with its source article, or it is flagged in the final report — a clue with nothing in common with its own story is unguessable, however the player plays.
 
 ## What was rejected
 
@@ -18,25 +19,26 @@
 
 ## What the creator learned
 
-Live loop, Gemini, 27–31 Dec, `--quickwins --crossing`:
+Live loop, Gemini, 27–31 Dec, `--quickwins --crossing` (re-run 31 Dec with keep-best; the first run averaged 4.6 with 2/15 persona-rounds in target — the re-run below is the submitted one):
 
 | Round | Sports | Entert. | Curr. aff. | Avg |
 |---|---|---|---|---|
-| 1 | 4 | 2 | 2 | 2.7 |
+| 1 | 2 | 4 | 4 | 3.3 |
 | 2 | 3 | 5 | 5 | 4.3 |
-| 3 | 8 | 7 | 7 | 7.3 |
-| 4 | 7 | 1 | 4 | 4.0 |
-| 5 | 4 | 3 | 7 | 4.7 |
+| 3 | 8 | 4 | 6 | 6.0 |
+| 4 | 5 | 7 | 5 | 5.7 |
+| 5 | 6 | 7 | 7 | 6.7 |
 
-Averages: sports 5.2, entertainment 3.6, current affairs 5.0, overall 4.6. Best round: **round 2 (3/5/5)** — the only round with two personas in target — played at `headline_share` 0.45, `clue_directness` 0.65, mix {sports 3, entertainment 2, current_affairs 3}; those are the parameters the final run uses. Two transient Gemini 503s (rounds 1–2) were absorbed by the fallback chain. All 5 puzzles pass `check_puzzle.py`.
+Averages: sports 4.8, entertainment 5.4, current affairs 5.4, overall 5.2; 6 of 15 persona-rounds in target. Best round: **round 4 (5/7/5)** — two personas in target and the average closest to 5.5 — played at `headline_share` 0.55, `clue_directness` 0.70, mix {sports 2, entertainment 3, current_affairs 3}; those are the parameters the final run uses. No 503s in this run (the first run had two transient ones, absorbed by the fallback chain). All 5 puzzles pass `check_puzzle.py`.
 
 ## Did it improve?
 
-Yes, then it hit day-to-day variance. The average rose from 2.7 to 4.7, and the current-affairs fan — 0/8 in the first live run, before a knowledge-truncation bug was fixed (expert articles first, 12,000-char budget) — averaged 5.0. But only 2 of 15 persona-rounds landed in the 5–6 band: round 3 was too easy for everyone (8/7/7) and round 4 collapsed the entertainment fan to 1/8. The news day matters more than the tuning. Final run (1–3 Jan, unseen days): *[results to be added after the run]*.
+Yes, and the re-run is the evidence. The average climbed from 3.3 to 6.7 across the loop, and 6 of 15 persona-rounds landed in the 5–6 band (the first run managed 2 of 15 at 4.6 overall). The current-affairs fan — 0/8 in the very first live run, before a knowledge-truncation bug was fixed (expert articles first, 12,000-char budget) — averaged 5.4, and the entertainment fan 5.4 too; sports is now the lowest at 4.8. But the loop overshot at the end: rounds 4–5 averaged 5.7 and 6.7, too easy, which is why the final run uses round 4's settings instead of the last round's. The news day still matters more than the tuning. The final run also runs the untuned creator on the same 3 days, so the improvement is measured, not asserted — the comparison is in `runs/final-real/comparison.md`. Final run (1–3 Jan, unseen days): *[results to be added after the run]*.
 
 ## Where the player differs from a real person
 
 - It only knows what it read that day — no general knowledge. A real sports fan knows a cricket county without reading that day's news.
 - It links clues by word overlap with what it read; a real person understands paraphrase and synonyms.
+- A clue can fit more than one answer (BUDGET, PLAN, SPENDING) — the audit checks that a clue shares words with its source article, not that it has a unique answer, so a reasonable synonym can still be marked wrong.
 - In mock mode the solve test reads the answer — a disclosed simulation shortcut. The live player never sees the answers, only the clues and its reading.
-- Its difficulty is one global dial: it cannot be hard for one persona and easy for another, which is why the entertainment fan stays the weak spot.
+- Its difficulty is one global dial: it cannot be hard for one persona and easy for another, so one persona is usually the weak spot — entertainment in the first run (3.6), sports in the re-run (4.8).

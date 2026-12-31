@@ -52,6 +52,32 @@ def _check_unseen(dates, path=SEEN_DATES_PATH):
             f"Use fresh days the creator has not learned from.")
 
 
+def audit_clues(puzzle, articles_by_title):
+    """Clue-quality audit for one puzzle (an eval, not a filter).
+
+    For each word, count how many of the clue's content words appear in
+    its source article's text (title + description + body). A clue with
+    fewer than 2 shared words has almost nothing in common with its own
+    story — it is unguessable from the news, however the player plays.
+    The bar (2) is the same linkability rule the mock player uses.
+    Returns {"ok": n, "weak": [{id, answer, clue, overlap}]}.
+    The audit only reports; it never changes a puzzle — the final run is
+    one honest run, not a cherry-picked one.
+    """
+    ok, weak = 0, []
+    for w in puzzle["words"]:
+        art = articles_by_title.get(w["source"]["title"])
+        text = art.text() if art else ""
+        know = set(news.content_words(text))
+        overlap = len(set(news.content_words(w["clue"])) & know)
+        if overlap >= 2:
+            ok += 1
+        else:
+            weak.append({"id": w["id"], "answer": w["answer"],
+                         "clue": w["clue"], "overlap": overlap})
+    return {"ok": ok, "weak": weak}
+
+
 def run_day(news_date, parameters, puzzle_id, seed, mode,
             allow_mock_news=True, prefetched=None):
     """Build and play one day's puzzle. Returns (puzzle, info).
@@ -99,6 +125,7 @@ def run_day(news_date, parameters, puzzle_id, seed, mode,
     info["solves"] = {p["persona"]: p["words_solved"]
                       for p in puzzle["plays"]}
     info["gave_up"] = {p["persona"]: p["gave_up"] for p in puzzle["plays"]}
+    info["clue_audit"] = audit_clues(puzzle, articles_by_title)
 
     errs = check_puzzle.check(puzzle)
     if errs:
@@ -158,6 +185,7 @@ def run_loop(start_date, days, mode, out_dir, quickwins=False,
             "placement_fallback": info.get("placement_fallback", False),
             "news_source": info["news_source"],
             "candidates": info["candidates"],
+            "weak_clues": len(info["clue_audit"]["weak"]),
         }
         log.append(entry)
         with open(os.path.join(out_dir, f"loop-{rnd}.json"), "w",
@@ -215,18 +243,108 @@ def run_loop(start_date, days, mode, out_dir, quickwins=False,
     return log, best_params
 
 
-def run_final(dates, mode, out_dir, quickwins=False, crossing=False):
+def _write_final_report(out_dir, results, parameters, fresh):
+    """One-page report for a final run: solves, clue audit, checker,
+    news source — the eval summary for the run, next to the puzzles."""
+    lines = ["# Final run report\n\n"]
+    lines.append("Creator: " + ("fresh baseline (untuned, for the "
+                "improvement comparison)" if fresh else
+                "learned parameters (best round of the loop)") + "\n\n")
+    lines.append(f"Parameters: `{json.dumps(parameters, sort_keys=True)}`\n\n")
+    total_in, avgs = 0, []
+    for path, info in results:
+        solves = info["solves"]
+        avg = sum(solves.values()) / len(solves)
+        avgs.append(avg)
+        n_in = sum(1 for v in solves.values() if 5 <= v <= 6)
+        total_in += n_in
+        audit = info["clue_audit"]
+        gave = [p for p, g in info["gave_up"].items() if g]
+        lines.append(f"## {info['puzzle_id']} — {info['date']}\n\n")
+        lines.append("Solves: " + ", ".join(
+            f"{p} {s}/8" for p, s in solves.items()) +
+            f" (average {avg:.1f}, {n_in}/3 personas in the 5-6 target" +
+            (f"; gave up: {', '.join(gave)}" if gave else "") + ")\n\n")
+        lines.append(f"News: {info['news_source']}; checker: "
+                     f"{info['checker']}; clue audit: {audit['ok']}/8 clues "
+                     f"share >=2 content words with their source article.\n\n")
+        for w in audit["weak"]:
+            lines.append(f"- WEAK clue {w['id']} ({w['answer']}): "
+                         f"\"{w['clue']}\" — only {w['overlap']} shared "
+                         f"content word(s) with its article.\n")
+        if audit["weak"]:
+            lines.append("\n")
+    overall = sum(avgs) / len(avgs) if avgs else 0
+    lines.append(f"## Overall\n\nOverall average {overall:.1f}/8; "
+                 f"{total_in}/9 persona-days in the 5-6 target.\n")
+    report_path = os.path.join(out_dir, "final-report.md")
+    with open(report_path, "w", encoding="utf-8") as f:
+        f.write("".join(lines))
+    print(f"wrote {report_path}")
+
+
+def compare_final_runs(real_dir, baseline_dir, out_path):
+    """Compare the learned-params final run with the fresh baseline on
+    the same 3 days: the improvement measured, not asserted. Both runs
+    share the news and the code, so only the parameters differ."""
+    def load(d):
+        out = []
+        for i in (1, 2, 3):
+            with open(os.path.join(d, f"final-{i}.json"),
+                      encoding="utf-8") as f:
+                out.append(json.load(f))
+        return out
+    real, base = load(real_dir), load(baseline_dir)
+    lines = ["# Final run comparison: learned vs fresh baseline\n\n",
+             "Same 3 days, same code, same news — only the creator's "
+             "parameters differ. The delta is the improvement the loop "
+             "produced.\n\n",
+             "| Puzzle | Learned (avg) | Baseline (avg) | Delta |\n",
+             "|---|---|---|---:|\n"]
+    tot_r, tot_b, in_r, in_b = 0, 0, 0, 0
+    for r, b in zip(real, base):
+        def stats(p):
+            s = [pl["words_solved"] for pl in p["plays"]]
+            return sum(s) / len(s), sum(1 for v in s if 5 <= v <= 6)
+        ar, ir = stats(r)
+        ab, ib = stats(b)
+        tot_r += ar
+        tot_b += ab
+        in_r += ir
+        in_b += ib
+        lines.append(f"| {r['puzzle_id']} ({r['news_date']}) | {ar:.1f} | "
+                     f"{ab:.1f} | {ar - ab:+.1f} |\n")
+    lines.append(f"\nOverall average: learned {tot_r / 3:.1f} vs baseline "
+                 f"{tot_b / 3:.1f} ({(tot_r - tot_b) / 3:+.1f}). In-target "
+                 f"persona-days: learned {in_r}/9 vs baseline {in_b}/9.\n")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write("".join(lines))
+    print("".join(lines))
+    print(f"wrote {out_path}")
+    return out_path
+
+
+def run_final(dates, mode, out_dir, quickwins=False, crossing=False,
+              fresh=False):
     """Final run: the improved creator on 3 unseen days. No tuning here.
 
     Uses the learned parameters (which carry the flags of the loop that
     produced them); the quickwins/crossing arguments only override those
     flags when set, e.g. to run the final with the upgrades on top of
-    parameters learned without them. Mock news is refused here: if the
-    RSS fetch fails, the run must fail loudly instead of building the
-    submitted puzzles from clearly-labelled fake data."""
-    _check_unseen(dates)
+    parameters learned without them. With fresh=True the learned
+    parameters are ignored and the untuned creator runs instead — the
+    baseline for the improvement comparison (same 3 days, same code,
+    only the parameters differ, so the delta is the improvement
+    measured, not asserted). A fresh (baseline) run is a diagnostic, not
+    a submission, so it neither checks nor records the seen dates — the
+    learned run is the one that must use unseen days. Mock news is
+    refused here: if the RSS fetch fails, the run must fail loudly
+    instead of building the submitted puzzles from clearly-labelled fake
+    data."""
+    if not fresh:
+        _check_unseen(dates)
     os.makedirs(out_dir, exist_ok=True)
-    learned = P.load_learned()
+    learned = None if fresh else P.load_learned()
     parameters = learned if learned else P.fresh(quickwins=quickwins,
                                                  crossing=crossing)
     if quickwins:
@@ -238,7 +356,8 @@ def run_final(dates, mode, out_dir, quickwins=False, crossing=False):
             parameters["topic_mix"] = dict(P.QUICKWINS_MIX)
     if crossing:
         parameters["crossing"] = True
-    print(f"final run with params: {parameters}")
+    print(f"final run with params: {parameters}"
+          f" ({'fresh baseline' if fresh else 'learned'})")
     results = []
     for i, d in enumerate(dates, start=1):
         seed = int(d.strftime("%Y%m%d"))
@@ -247,8 +366,13 @@ def run_final(dates, mode, out_dir, quickwins=False, crossing=False):
         path = os.path.join(out_dir, f"final-{i}.json")
         with open(path, "w", encoding="utf-8") as f:
             json.dump(puzzle, f, indent=2, sort_keys=True, ensure_ascii=False)
+        audit = info["clue_audit"]
         print(f"final-{i} {d}: solves={info['solves']} checker="
-              f"{info['checker']} -> {path}")
+              f"{info['checker']} clue audit: {audit['ok']}/8 ok"
+              f"{'' if not audit['weak'] else ' WEAK: ' + ', '.join(w['id'] for w in audit['weak'])}"
+              f" -> {path}")
         results.append((path, info))
-    _record_seen(dates)
+    if not fresh:
+        _record_seen(dates)
+    _write_final_report(out_dir, results, parameters, fresh)
     return results, parameters
